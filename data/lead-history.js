@@ -1,18 +1,4 @@
-/* 每日线索历史去重（保留最近约 60 条） */
 window.LEAD_HISTORY = [
-  "2026-12-21|StoReel（AI 原生互动短剧平台 / StoReel Canvas 创作社区）|北京世哆睿安科技有限公司（总部新加坡；美国主体 STOREEL US INC.）",
-  "2026-12-21|Castloop（AI 互动剧平台，Saylo 同门产品）|元象科技 XVERSE Technology Inc.",
-  "2026-12-21|Qrece（墨西哥消费金融 App）|奇富科技（Qifu Technology，NASDAQ: QFIN）",
-  "2026-12-21|《Differences - Find & Spot It》（找不同解谜手游）|克鲁（北京）网络科技有限公司 / Guru Game",
-  "2026-12-22|HeyBondio / Bondio（北美家庭 AI 陪伴硬件 + 家庭 App）|HeyBondio（上海徐汇团队，15 人以下）",
-  "2026-12-22|Moras（面向海外内容创作者的自动化选品与带货平台）|攀峰智能 K2 Lab（创始人王铭，前钉钉副总裁）",
-  "2026-12-22|Pavo AI（AI 短剧视频创作平台）/ Agnes Video 3.0|南京市爱思人工智能科技有限公司（Agnes AI，新加坡 Sapiens AI 旗下）",
-  "2026-12-22|方舟 TechLab（AI 设计创作平台 techlab.design）|重庆溯源方舟智能科技有限公司",
-  "2026-12-22|小智 AI（xiaozhi-esp32 开源 AI 语音助手 / AI 硬件大脑）|十方融海（深圳，小智 AI 开源项目团队；总经理雷浪声）",
-  "2026-12-22|FlickReels（海外短剧 App）|海南掌玩网络科技有限公司（海外主体 FARSUN PTE. LTD.）",
-  "2026-12-22|ReelyGo（海外短剧平台）|杭州长鹰科技有限公司（掌玩系，法定代表人郑庆亮）",
-  "2026-12-22|Ai伴侣（AI 角色定制与陪伴社区 App）|无忧童话科技有限公司",
-  "2026-12-22|Mini Reels - Short Drama（海外短剧与微电影 App）|广州优路网络科技有限公司（You Only Live Once Studio）",
   "2026-12-22|eChineseLearning 华裔少儿中文 / 灵犀中文|陕西汉唐中天信息技术有限公司",
   "2026-12-22|星天娃 Tianwaa（国际中文直播课 App）|杭州天娃网络科技有限公司",
   "2026-12-22|ClassIn（全球教与学一体化平台）|北京翼鸥教育科技有限公司",
@@ -59,5 +45,18 @@ window.LEAD_HISTORY = [
   "2026-12-25|ShortsWave（海外短剧）|南京网眼信息技术有限公司（WebEye）",
   "2026-12-25|Myrelle（海外短剧）|陕西百慧嘉德网络科技有限公司",
   "2026-12-25|星路科技 FinRWA Platform / 星财富|星路金融科技控股有限公司（复星财富孵化）",
-  "2026-12-25|Frost Valley（二合消除）|在线途游（北京）科技有限公司（途游游戏）"
+  "2026-12-25|Frost Valley（二合消除）|在线途游（北京）科技有限公司（途游游戏）",
+  "2026-12-28|Mira（AI 女性向互动陪伴）|西湖心辰（杭州西湖心辰科技有限公司）",
+  "2026-12-28|Looki（AI 穿戴 / AI 生活记录）|深圳光智时空科技有限公司（Looki Tech Limited）",
+  "2026-12-28|Hushee（AI 互动小说）|RIVEROLL LIMITED（香港主体）",
+  "2026-12-28|Sweet AI（AI 陪伴）|SmartXLib Limited（中国香港）",
+  "2026-12-28|Popia（AI 角色互动）|METASTONE PTE. LTD. / Yuanshi Innovation Tech Limited",
+  "2026-12-28|Catchi（看短剧学英语）|杭州好奇海科技有限公司（CurioSea Pte. Ltd.）",
+  "2026-12-28|途伴 PathPal AI|北京途识科技有限公司",
+  "2026-12-28|My Wordflow（AI 中文教学工具）|北京岩火教育科技有限公司",
+  "2026-12-28|MiniTV（海外短剧）|长沙掌邦文化传媒有限公司（Dingding HK）",
+  "2026-12-28|LOKTV（海外短剧）|重庆万恩网络科技有限公司",
+  "2026-12-28|VideoToon / MangaToon（漫画与漫剧出海）|上海若古信息科技有限公司",
+  "2026-12-28|Bitget（加密资产交易平台）|Bitget",
+  "2026-12-28|Game Hollywood（海外手游发行）|广州游莱互动网络科技有限公司（游莱互动集团有限公司，HKEX: 2020）"
 ];
