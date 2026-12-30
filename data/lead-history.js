@@ -1,18 +1,5 @@
 // 已推送线索历史（每日去重用，保留最近约 60 条）
 window.LEAD_HISTORY = [
-  "2026-12-23|TalkAI练口语|深圳市惊叹科技有限公司",
-  "2026-12-23|可栗口语（OralCraft）|语韵说（温州）科技有限公司",
-  "2026-12-23|嘉银科技海外信贷|嘉银科技（NASDAQ: JFIN）",
-  "2026-12-23|时尚百货城 Fashion Mall City|深圳市爱的番茄科技有限公司（Tomato Games）",
-  "2026-12-24|3Chat.ai（AI 销冠智能体 / 国际版）|上海纽酷三言科技有限公司",
-  "2026-12-24|Trooly.AI（AI-Native 用户研究平台）|元生万物（上海）人工智能科技有限公司",
-  "2026-12-24|Memoket Gem（AI 记忆可穿戴硬件＋订阅）|穗升科技",
-  "2026-12-24|Yoroll（AI 互动叙事／互动短剧创作平台）|LinearGame Pte. Ltd.（前字节团队）",
-  "2026-12-24|LAiPIC VinaAI / Vina AI（AI 绘画与视频创作）|深圳市前海手绘科技文化有限公司（来画）",
-  "2026-12-24|italki（全球语言学习平台）|千言信息技术（上海）有限公司",
-  "2026-12-24|PalFish English（伴鱼英语海外版）|北京读我科技有限公司（伴鱼）",
-  "2026-12-24|阿卡索外教网（Acadsoc 海外业务）|深圳阿卡索外教网",
-  "2026-12-24|LuckyShort —— AI Dramas|BY FUSION PTE. LTD.",
   "2026-12-24|Kalos TV —— Short Dramas & Reels|杭州青榕文化传媒有限公司（Storyverse Co.）",
   "2026-12-24|RedShort / ReelBox（映宇宙海外短剧）|映宇宙集团有限公司",
   "2026-12-24|DramaProfit（海外短剧 App）|广州 WANTTOstudio",
@@ -59,5 +46,18 @@ window.LEAD_HISTORY = [
   "2026-12-29|Gem Shorts / GemShorts（海外短剧）|Beautiful Vision Media Co., Limited",
   "2026-12-29|CrestReel - Short Dramas&TV（海外短剧）|MAJOR TECHNOLOGY",
   "2026-12-29|OPay（非洲数字支付与信贷）|OPay Digital Services Limited",
-  "2026-12-29|Tidy House: Clean Room Sort（休闲整理合成）|武汉市多比特信息科技有限公司"
+  "2026-12-29|Tidy House: Clean Room Sort（休闲整理合成）|武汉市多比特信息科技有限公司",
+  "2026-12-30|EVE / Elys（3D AI 伴侣）|自然选择(深圳)智能有限公司",
+  "2026-12-30|Mivora AI（AI 图像修图）|上海子未网络科技有限公司",
+  "2026-12-30|imely（AI 角色互动）|AI HAY PTE. LTD.（中国团队，新加坡注册）",
+  "2026-12-30|Snowie AI / 啾儿啾儿（关系 AI 情感副驾驶）|四川省云上小啾科技有限公司",
+  "2026-12-30|口袋专家AI|北京跃迁效应人工智能科技有限公司",
+  "2026-12-30|伴语 Banyoo（AI 口语陪练）|上海墨斗曲线智能科技有限公司",
+  "2026-12-30|XLangAI（AI 语言学习）|济南广天信息科技有限公司",
+  "2026-12-30|新东方比邻中文 Blingo（海外中文与双语教育）|新东方教育科技集团",
+  "2026-12-30|光盒动力 LightX / 燃梦谷 DreamonFun（AI 剧承制与自制）|广州光盒动力文化传播有限公司",
+  "2026-12-30|HiiPlay（海外短剧/互动内容）|诗与远方（上海）文化创意有限公司",
+  "2026-12-30|ReelRush（海外短剧）|北京悦映星河科技有限公司",
+  "2026-12-30|数禾科技海外消费金融业务|上海数禾信息科技有限公司",
+  "2026-12-30|易娱网络海外手游发行（《Last Asylum: Plague》研发）|上海易娱网络科技有限公司"
 ];

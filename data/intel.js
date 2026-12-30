@@ -1,6 +1,6 @@
 // 每日行业情报 · 数据契约：window.INTEL = {...}
 window.INTEL = {
-  "updatedAt": "2026-12-29T09:55:00+08:00",
+  "updatedAt": "2026-12-30T09:55:00+08:00",
   "marketPulse": [
     {
       "label": "2026 全球手游新游收入榜：中国厂商包揽前五、Top15 占 9 席，但盘子同比缩 45%",
@@ -21,414 +21,24 @@ window.INTEL = {
       "source": "https://www.shortdramadata.com/zh/rankings/paid"
     },
     {
-      "label": "中国应用占全球安装量 17%，东南亚 AI 安装 +36%、印尼 +139%、泰国金融 +272%",
-      "value": "Adjust 联合 Sensor Tower《2026 年中国应用出海报告》：2026 年中国应用占全球安装量 17%（2025 年为 14%）、贡献全球 31% 移动游戏安装量；上半年中国应用占海外短剧下载 85%；Q3 东南亚 AI 应用安装量同比 +36%、印尼 +139%，泰国金融应用安装量同比 +272%，东南亚金融类 ATT 许可率达 81.9%。",
-      "note": "这组数据专门用来打开「区域加投」的话题：问客户「印尼 +139% 你有没有单独开素材线」，或者对金融客户说「泰国 ATT 81.9%，从注册到付费的链路基本能看清」。讲具体市场比讲大盘更能拿到预算。",
-      "source": "https://www.jiemian.com/article/15404862.html"
-    },
-    {
-      "label": "扬帆 AI 社交双周榜：Top30 合计增收 442 万美元，29 家中国团队入围",
-      "note": "扬帆出海统计 2026/12/7—12/20：全球 AI 社交应用下载/收入增长榜 Top30 双周增收 442 万美元，29 家中国团队入围；Saylo 同期广告投放约 4231 条、主投美英澳，并新增剧情视频与青少年模式。",
+      "label": "12/7—12/20 全球 AI 社交 Top30 双周增收 442 万美元，29 家中国及华人厂商入围",
+      "value": "扬帆出海统计 2026/12/7—12/20：全球 AI 社交下载增长榜 Top30 环比增量 239.08 万次（+68.4%），收入增长榜 Top30 环比增量 442.22 万美元（+78.4%）；收入 Top3 合计贡献 281.15 万美元增量、占 63.6%；下载榜 18 款新上榜贡献 51.9% 增量，29 家中国及华人出海厂商入围四大榜单。",
+      "note": "用「新上榜占下载增量 51.9%」打开中小团队话题：赛道不是只有老玩家，新品仍有窗口。配 Cuddmi 押西语/意语、Mivora AI 押印度这类具体打法聊「分市场素材」，比报大盘更能拿到试投预算。",
       "source": "https://www.yfchuhai.com/article/10229862.html"
     },
     {
-      "label": "返点红利退潮＋自动化停用节点集中，代理商竞争转向服务能力",
-      "value": "公开行业核算显示，Meta 常规返点基本归零、仅大消耗客户有议价空间；TikTok Smart+ API 自 2027 年 1 月 1 日不再支持新建旧版手动系列，Google Ads Child Safety 独立政策 1 月 11 日全球执行。",
-      "note": "元旦前后最好用的触达由头：「TikTok 1 月 1 日旧版手动接口停用，你的投放结构迁移排期了吗？」用实用提醒换回复，比群发合作邀请有效。",
+      "label": "Tipsy Chat 完成约 3000 万美元融资、估值超 10 亿美元，Q3 月均用户支出超 1240 万美元",
+      "value": "彭博社 12/29 报道：中国 AI 陪伴应用 Tipsy Chat 完成约 3000 万美元融资，五源资本领投、Makers Fund 跟投，估值翻倍超 10 亿美元；Sensor Tower 估算其 2026 年 9 月移动端月活 260 万，Q3 用户月均支出超 1240 万美元；但因内容审查于 10 月从美国等市场 App Store 下架，安卓与网页端仍可访问。",
+      "note": "这是跟 AI 陪伴客户最有效的开场：「商业化跑通了，卡点换成了内容审核和渠道合规」。顺势把我们的素材预审、年龄分级与账户风控当成交谈入口，比泛聊买量更有专业感。",
+      "source": "https://stock.jrj.com.cn/2026/12/29130959692656.shtml"
+    },
+    {
+      "label": "元旦前后投放节点集中：TikTok 旧版手动 API 1/1 停用、Meta 直播激励 12/31 截止",
+      "value": "TikTok Smart+ API 自 2027 年 1 月 1 日起不再支持新建非搜索旧版手动系列；Meta 直播视频广告新手激励报名 2026 年 12 月 31 日截止（1:1 返抵扣金、最高 1000 美元）；Meta 土耳其广告地区费用 1 月 1 日由 5% 降至 2.5%。",
+      "note": "这两天最好用的触达由头，不需要谈报价：「TikTok 1 月 1 日旧版手动接口停用，你的投放结构迁移排期了吗？」用实用提醒换回复，元旦前送达率也高。",
       "source": "https://cylshao.com/notes/overseas-big-media-agency-2026"
     }
   ],
-  "appRankings": {
-    "game": [
-      {
-        "name": "《Last Asylum: Plague》（最后的庇护所：瘟疫）",
-        "publisher": "三七互娱发行 / 易娱网络研发",
-        "isChinese": true,
-        "markets": "美国约 35%、日本 10%、韩国 8%",
-        "performance": "AppMagic 2026 全球手游新游收入榜第一，截至 12/15 双商店内购净收入约 9490 万美元；10 月单月峰值 1260 万美元、11 月仍达 1110 万美元",
-        "comment": "「医疗经营＋4X SLG」融合玩法把收入峰值延后到 10 月，说明前期集中买量、后期长线回收的模型仍成立。聊 SLG 客户时可以问：你的新手前 30 分钟转化和长线付费点，有没有按美日韩分市场拆开优化？",
-        "source": "https://m.ali213.net/news/261223/226899.html"
-      },
-      {
-        "name": "《心动小镇》Heartopia",
-        "publisher": "心动网络",
-        "isChinese": true,
-        "markets": "中国大陆 20%、日本 18%、美国 16%，覆盖 100 多国",
-        "performance": "AppMagic 2026 新游收入榜第二，约 8050 万美元；1 月全球上线即登顶 50 多国 iOS 免费榜，2 月单月峰值 1510 万美元",
-        "comment": "老产品分阶段出海照样能进全球第二，适合跟「国内跑通、海外还没动」的中小团队聊：先选哪几个市场分批放量、素材要不要按日本/美国分开做，是能立刻帮上忙的切入点。",
-        "source": "https://m.ali213.net/news/261223/226899.html"
-      },
-      {
-        "name": "《明日方舟：终末地》",
-        "publisher": "鹰角网络",
-        "isChinese": true,
-        "markets": "中国 33%、日本 32%（双商店口径）",
-        "performance": "AppMagic 2026 新游收入榜第三，双商店净收入约 7830 万美元；PC、PS5 与官网直充未计入，官方曾披露上线两周全平台流水超 12 亿元",
-        "comment": "跨端收入不计入双商店榜，是跟中重度客户聊「归因口径」的现成例子：只盯商店 IAP 会低估真实回收，容易把出价压得太保守。",
-        "source": "https://m.ali213.net/news/261223/226899.html"
-      },
-      {
-        "name": "《好莱坞合成：星梦逆袭》Hollywood Merge",
-        "publisher": "友塔游戏",
-        "isChinese": true,
-        "markets": "欧美为主",
-        "performance": "AppMagic 2026 新游收入榜第五；11 月单月双商店净收入约 950 万美元，高于《心动小镇》与《终末地》当月之和",
-        "comment": "二合＋换装＋社区投票把峰值放到 10 月、11 月仍在高位，是「轻中度长线运营」的范本。可拿它去聊合成类中小团队：素材迭代节奏和社区活动节点怎么配合投流放量。",
-        "source": "https://www.baijing.cn:8443/article/57819"
-      },
-      {
-        "name": "Gossip Harbor / Whiteout Survival 无尽冬日",
-        "publisher": "柠檬微趣 / 点点互动",
-        "isChinese": true,
-        "markets": "欧美、日韩为主",
-        "performance": "合成与 SLG 出海常青头部，持续位居中国厂商出海收入前列；合成品类已升至中国出海第二大收入品类（20.15%）",
-        "comment": "头部常青品的价值不在「学它」，而在「避开它」：跟中小团队聊合成赛道时直接说「别在通用题材硬碰，先找题材＋订单制这类细分切口」，更容易建立专业信任。",
-        "source": "https://www.dzwww.com/xinwen/jishixinwen/202612/t20261222_18410157.htm"
-      },
-      {
-        "name": "Word Jam",
-        "publisher": "Zego Studio（越南，iKame）",
-        "isChinese": false,
-        "markets": "欧美休闲市场",
-        "performance": "白鲸出海 12 月 22 日：拧螺丝＋单词混搭新品，上线后月流水快速突破百万美元",
-        "comment": "非中国团队的混搭玩法做到百万美元月流水，最适合用来刺激国内休闲客户：「玩法创新比买量规模更值钱」，顺势问对方今年有没有新品测试预算和快速验证通道。",
-        "source": "https://ad.36kr.com/p/4122019245658371"
-      },
-      {
-        "name": "《Tricky Puzzle 2》/《疯狂大脑洞》",
-        "publisher": "一克科技（广州）有限公司",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "海外解谜休闲市场",
-        "performance": "中小休闲团队代表产品，2026 年 12 月进入海外解谜榜观察视野",
-        "comment": "中小解谜团队的典型瓶颈是单品量级小、拿不到平台优质流量。切入话术：「先用单一市场小预算把关卡前 3 分钟留存和广告变现跑顺，再复制到第二市场」，比一上来谈框架更现实。",
-        "source": "https://enjoyglobal.net/detail/news/2026122101"
-      },
-      {
-        "name": "《嘎嘎特攻》",
-        "publisher": "4399",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "海外轻度休闲市场",
-        "performance": "2026 年末新品，被列为中小体量出海休闲产品动态",
-        "comment": "母大子小典型：集团有资源，但新出海产品团队预算独立、需要单独验证。可从「新品冷启动的分市场素材测试」切进去，别一上来对接集团采购。",
-        "source": "https://field.10jqka.com.cn/20261215/c682885415.shtml"
-      },
-      {
-        "name": "Tidy Room",
-        "publisher": "Circle Games（土耳其，腾讯领投 2500 万美元 A 轮）",
-        "isChinese": false,
-        "tier": "sme",
-        "markets": "美国为主",
-        "performance": "白鲸出海 12 月 12 日：上线不到一月流水 90 万美元，连续 10 天登顶美国 iPhone 手游下载榜，日流水破 10 万美元",
-        "comment": "不到一月 90 万美元是证明「中小团队单品也能跑出量级」的最好对标号。拿它跟国内休闲客户开场，再落到具体动作：首月买量节奏、素材多角度测试和付费点前置。",
-        "source": "https://ad.36kr.com/p/4107863321724673"
-      }
-    ],
-    "finance": [
-      {
-        "name": "AdaKami（印尼 BNPL）",
-        "publisher": "信也科技（NYSE: FINV）",
-        "isChinese": true,
-        "markets": "印尼",
-        "performance": "信也海外核心产品之一；印尼日息上限 0.3%、2026 年 1 月债务收入比从 40% 收紧至 30%，持牌网贷停在 94 家、新牌照冻结",
-        "comment": "监管收紧反而抬高持牌玩家的门槛。跟这类客户聊别谈「冲量」，谈「合规素材预审＋老客复贷分层」，正好接上平台金融专类与加白名单的前置经验。",
-        "source": "https://baijingapp.com/article/57615"
-      },
-      {
-        "name": "JuanHand（菲律宾借贷）",
-        "publisher": "信也科技",
-        "isChinese": true,
-        "markets": "菲律宾",
-        "performance": "信也菲律宾主力现金贷产品；菲律宾有效月息上限由 15% 压至 12%，第 20 号通函规定每家持牌公司最多运营 5 个借贷 App",
-        "comment": "「一牌最多 5 个 App」直接决定多产品矩阵怎么排。可问客户：被下架或受限的 App 流量，有没有预案迁移到合规主 App 并重新做账户预热？",
-        "source": "https://baijingapp.com/article/57615"
-      },
-      {
-        "name": "Qrece（墨西哥消费金融）",
-        "publisher": "奇富科技（NASDAQ: QFIN）",
-        "isChinese": true,
-        "markets": "墨西哥、英国（牌照）",
-        "performance": "财联社 12 月报道：墨西哥快速放量、仍处投入期，10 月获英国消费信贷牌照",
-        "comment": "墨西哥过去两年九家中资落子、2026 年底仅剩五家，且 9 月苹果两天内下架 32 款借贷 App。切入点是「开户主体与本地牌照对齐＋商店合规预审」，别等被下架才救火。",
-        "source": "https://www.cls.cn/detail/2552813"
-      },
-      {
-        "name": "嘉银科技海外业务",
-        "publisher": "嘉银科技（NASDAQ: JFIN）",
-        "isChinese": true,
-        "markets": "印尼、墨西哥",
-        "performance": "Q3 财报电话会：墨西哥放款量同比 +177%、印尼 +15%；印尼与第六家本地银行合作落地本地助贷，累计注册用户同比约 +41%",
-        "comment": "本地助贷落地后投放口径会变：从「纯现金贷拉新」转向「银行合作产品的定向人群」。可问客户新合作产品是否要重做金融专类声明与人群分层。",
-        "source": "https://www.fool.com/earnings/call-transcripts/2026/12/04/jiayin-jfin-q3-2026-earnings-call-transcript"
-      },
-      {
-        "name": "富途 moomoo",
-        "publisher": "富途控股",
-        "isChinese": true,
-        "markets": "新加坡、马来西亚、澳大利亚等超 9 国持牌",
-        "performance": "12 月 14 日香港站分享：全球服务超 3000 万用户，新马澳证券类 App 下载榜第一",
-        "comment": "证券类 App 在多数平台须走金融服务验证与白名单。「多国持牌＋按市场分层审核」正是能帮客户省时间的活，适合从开户资质预审切入。",
-        "source": "https://news.qq.com/rain/a/20261215A08AU400"
-      },
-      {
-        "name": "Monee（东南亚数字消费信贷）",
-        "publisher": "冬海集团 Sea Limited",
-        "isChinese": false,
-        "markets": "东南亚",
-        "performance": "东南亚本地平台系信贷产品，依托生态流量运营；Q3 泰国金融应用安装量同比 +272%、东南亚金融类 ATT 许可率 81.9%",
-        "comment": "生态流量型玩家不缺量，最有价值的话题是「怎么把 ATT 高授权率的转化信号回传给平台、优化后链路」，可反向用于教育自有流量不足的中小金融客户。",
-        "source": "https://www.baijingapp.com/m/article/57458"
-      },
-      {
-        "name": "Fundo（澳大利亚信贷）",
-        "publisher": "信也科技",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "澳大利亚、新西兰",
-        "performance": "信也海外矩阵中的中小规模市场产品，配合澳新合规体系运营",
-        "comment": "大厂旗下小规模子市场最适合「母大子小」打法：预算独立、量级不大但合规要求高。可先提供澳新金融专类与素材预审，再谈小预算验证。",
-        "source": "https://baijingapp.com/article/57615"
-      },
-      {
-        "name": "Skyro（消费信贷 / BNPL）",
-        "publisher": "Skyro Lending / Advanced Finance Solutions（中国创始团队，新加坡总部）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "东南亚、拉美",
-        "performance": "中等体量跨境 BNPL，中国创始团队＋海外持牌主体运作",
-        "comment": "跨境持牌主体决定开户时「三一致」和本地实体证明怎么过。可从「多市场账户结构与主体材料对齐」切入，帮客户少走审核弯路。",
-        "source": "https://www.baijingapp.com/article/57615"
-      },
-      {
-        "name": "Cashify / Pesoloan",
-        "publisher": "菲律宾本地借贷 App（点点数据监测）",
-        "isChinese": false,
-        "tier": "sme",
-        "markets": "菲律宾",
-        "performance": "菲律宾本地中小借贷应用，与 JuanHand 同台竞争；菲律宾有效月息上限已压至 12%",
-        "comment": "中小借贷 App 最怕账户连坐（VAN 风控）与素材拒审。切入话术：「先帮你把主体、落地页、素材里的利率表述对一遍 12% 上限」，实用且不硬广。",
-        "source": "https://baijingapp.com/article/57615"
-      }
-    ],
-    "ai": [
-      {
-        "name": "CapCut / 豆包海外 AI 应用矩阵",
-        "publisher": "字节跳动",
-        "isChinese": true,
-        "markets": "全球",
-        "performance": "Adjust 报告：CapCut 2026 Q2 中国非游应用出海收入第二，Q3 海外 IAP 约 3 亿美元、创单季历史纪录",
-        "comment": "头部验证的是「AI 功能＋订阅」的变现天花板。跟中小 AI 工具团队聊时用它定锚，再把落点拉回对方：先做单一场景订阅转化，别一上来铺全功能。",
-        "source": "https://www.cs.com.cn/ssgs/cj2020/2026/12/08/detail_2026120810057345.html"
-      },
-      {
-        "name": "美图秀秀 / BeautyPlus / Wink / RoboNeo",
-        "publisher": "美图公司",
-        "isChinese": true,
-        "markets": "东亚、拉美、欧洲",
-        "performance": "截至 2026 年 9 月末全球付费订阅用户 1983 万、单季净增约 139 万；上半年海外付费订阅用户增速约为国内 2 倍；Picchi、MVLAND 净流水 ARR 分别接近 140 万、85 万美元",
-        "comment": "海外付费增速是国内两倍，说明影像类订阅在海外仍有溢价。可问客户：你的订阅定价是否按市场分档，而不是全球统一美元价？",
-        "source": "https://www.cs.com.cn/ssgs/cj2020/2026/12/08/detail_2026120810057345.html"
-      },
-      {
-        "name": "可灵 AI（KLING AI）",
-        "publisher": "快手",
-        "isChinese": true,
-        "markets": "全球",
-        "performance": "2026 年 ARR 达 5 亿美元级，AI 视频出海头部",
-        "comment": "AI 视频是今年出海吸金榜里的头部品类。聊客户时可从「生成次数免费额度→订阅转化」的漏斗切入，别只讲模型参数。",
-        "source": "https://news.qq.com/rain/a/20261214A0DE2X00"
-      },
-      {
-        "name": "PixVerse Lite",
-        "publisher": "爱诗科技",
-        "isChinese": true,
-        "markets": "全球",
-        "performance": "12 月 15 日完成整体 C 轮累计 29.8 亿元融资（阿里领投 C+），全球用户超 1.5 亿",
-        "comment": "大额融资后通常紧接着扩投放与扩市场，是典型的「有钱、要放量」窗口。触达时直接问新市场投放团队是否已搭好，比泛泛祝贺更有用。",
-        "source": "https://www.huxiu.com/ainews/16992.html"
-      },
-      {
-        "name": "Pavo AI / Agnes Video 3.0",
-        "publisher": "南京市爱思人工智能科技有限公司（Agnes AI）",
-        "isChinese": true,
-        "markets": "全球",
-        "performance": "Artificial Analysis 文生视频榜：Agnes-Video-3.0-Preview 以 1178 分居首；南京总部 2026 年落户",
-        "comment": "技术榜单登顶后是商业化放量的最佳时点。可从「榜单背书怎么转成素材卖点＋多语言落地页」切入，帮客户把技术优势讲给海外付费用户听。",
-        "source": "https://www.agnes-ai.com/"
-      },
-      {
-        "name": "MiraiMind",
-        "publisher": "挚文集团（陌陌）",
-        "isChinese": true,
-        "markets": "日本为主（超 60%）",
-        "performance": "白鲸出海 12 月 21 日：Q3 全球移动端收入约 120.5 万美元，跻身 AppMagic AI 陪伴收入 Top18",
-        "comment": "成熟集团做独立 AI 陪伴子产品、集中打日本，是「母大子小」的教科书案例。可问客户日本市场的素材本地化和角色设定有没有单独团队。",
-        "source": "https://www.163.com/dy/article/LEMTGSNG051189EA.html?spss=dy_author"
-      },
-      {
-        "name": "Mira（AI 女性向互动陪伴）",
-        "publisher": "西湖心辰（杭州西湖心辰科技有限公司）",
-        "isChinese": true,
-        "markets": "欧美、东南亚",
-        "performance": "Enjoy 出海 12 月报道：西湖心辰 7 款海外互动娱乐产品安卓累计下载约 1300 万；Mira 2026 年 11 月近 30 天下载约 33.5 万、单月内购 57.51 万美元、累计安卓下载约 89 万",
-        "comment": "新品单月内购 57.51 万美元，正好是「产品跑通、准备系统化放量」的阶段。切入点：女性向角色素材的付费人群对齐，以及欧美之外高付费市场的分市场出价。",
-        "source": "https://baijingapp.com/m/article/57829"
-      },
-      {
-        "name": "万兴喵影 / Wondershare Filmora",
-        "publisher": "万兴科技（300624.SZ）",
-        "isChinese": true,
-        "markets": "欧美、日本为主",
-        "performance": "消费级视频编辑出海主力，持续推进 AI 功能订阅",
-        "comment": "工具类订阅最吃「功能卖点 3 秒前置」的短视频素材。可拿它对聊同类工具客户：怎么把新 AI 功能做成可批量复用的素材模板。",
-        "source": "http://www.zqrb.cn/gscy/gongsi/2026-12-07/A1796632202317.html"
-      },
-      {
-        "name": "DeepSeek",
-        "publisher": "深度求索",
-        "isChinese": true,
-        "markets": "全球",
-        "performance": "中国 AI 应用全球分发代表，持续位居海外 AI 下载与讨论前列",
-        "comment": "国民级 AI 品牌在海外的影响力和合规敏感度都高。适合用作行业谈资，不宜当中小获客主线。",
-        "source": "https://g.pconline.com.cn/x/218/21868134.html"
-      },
-      {
-        "name": "Crushie AI",
-        "publisher": "SoulZ AI Inc.（中国团队，千帆香港主体发行）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "欧美为主、全球发行",
-        "performance": "2026 上半年收入 880 万美元；扬帆出海 11.23—12.06 全球 AI 社交收入增长榜冠军（+26.80 万美元）",
-        "comment": "中小 AI 陪伴跑通订阅的样本。切入：欧美之外高付费市场的多语言素材本地化，以及订阅漏斗拆分。",
-        "source": "https://www.yfchuhai.com/article/10229753.html"
-      },
-      {
-        "name": "Hushee（AI 互动小说）",
-        "publisher": "RIVEROLL LIMITED（香港主体）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "全球，欧美为主",
-        "performance": "白鲸出海 12 月报道：上线不到两个月冲进全球 AI 工具应用收入增量榜前五，统计期预估收入 51 万美元",
-        "comment": "两个月冲进收入增量榜前五，是典型的「刚起量、正要放量」窗口。开场可直接聊：互动小说的分支剧情怎么拆成多钩子素材，以及付费墙前置到哪一章最划算。",
-        "source": "https://www.baijing.cn/article/57829"
-      },
-      {
-        "name": "Sweet AI",
-        "publisher": "SmartXLib Limited（中国香港）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "巴西、印度合计近一半，另有美国",
-        "performance": "大声出海 12 月 24 日：2024 年 6 月上线、仅上 Google Play，累计下载 1196 万；2025 年 8 月单月下载 154 万、环比 +74.9%",
-        "comment": "「广告换聊天次数＋低价订阅」的新兴市场模型，痛点非常明确：广告密度一提体验就崩、不提 ARPU 上不去。切入点是分市场广告变现与付费墙平衡，比单纯降 CPI 有用得多。",
-        "source": "https://baijingapp.com/m/article/57829"
-      },
-      {
-        "name": "Saylo（AI 角色剧情互动）",
-        "publisher": "深圳元象信息科技有限公司",
-        "isChinese": true,
-        "markets": "美国、英国、澳大利亚、东南亚、日韩",
-        "performance": "扬帆出海 12/7—12/20 全球 AI 社交下载增长榜 Top30，同期广告投放约 4231 条、主投美英澳；截至 2025 年 7 月累计用户超 300 万",
-        "comment": "头部验证的是「角色互动＋剧情视频」的付费天花板。跟中小 AI 陪伴团队聊时，用它说明素材要跟着功能迭代走：新功能上线窗口先跑小预算测素材，再按付费市场分层放量。",
-        "source": "https://www.yfchuhai.com/article/10229862.html"
-      }
-    ],
-    "education": [
-      {
-        "name": "LingoAce / ACE Academy / Tutor Luna",
-        "publisher": "LingoAce（PPLINGO Pte Ltd，武汉领格教育科技有限公司）",
-        "isChinese": true,
-        "markets": "欧美、东南亚",
-        "performance": "2026 年发布 AI 英语产品 Tutor Luna 并获 WASC 全权认证；ACE Academy 2025 下半年数学学员增长 190%",
-        "comment": "教育类投放最怕成绩宣称无证据（英国 ASA 已封禁多个 AI 学习 App 广告）。可从「合规话术预审＋试听课到课转化回传」切入，专业感立得住。",
-        "source": "https://hk.prnasia.com/story/523382-1.shtml"
-      },
-      {
-        "name": "51Talk",
-        "publisher": "China Online Education Group（NYSE: COE）",
-        "isChinese": true,
-        "markets": "海外华人及东南亚",
-        "performance": "Q3 首次单季经营转正，营收 3440 万美元、同比 +30.7%",
-        "comment": "扭亏后通常会重新评估增长投入。切入：把预算从纯拉新拆到「试听→正价课」的后链路优化，用转化质量说服而非低价量。",
-        "source": "https://www.prnasia.com/story/560075-1.shtml"
-      },
-      {
-        "name": "QuestionAI",
-        "publisher": "作业帮",
-        "isChinese": true,
-        "markets": "东南亚、欧美",
-        "performance": "国内教育大厂旗下 AI 学习出海主力产品",
-        "comment": "大厂子产品预算独立、决策链相对短，适合从「AI 学习类素材在 TikTok 的合规标注与本地化」切入。",
-        "source": "https://www.lejucaijing.com/news-7535663764529148983.html"
-      },
-      {
-        "name": "Fluently",
-        "publisher": "Fluently（创始人兼 CEO Yurii Rebryk，乌克兰团队）",
-        "isChinese": false,
-        "markets": "欧美",
-        "performance": "创始人披露 ARR 达 1000 万美元、一年半增长 10 倍；TikTok 矩阵账号粉丝 1200 万",
-        "comment": "非中国团队的 TikTok 内容矩阵打法，正好给国内教育客户做对标：「不是只靠投流，达人矩阵＋自然内容先把信任做起来」。",
-        "source": "https://ad.36kr.com/p/4086630721206662"
-      },
-      {
-        "name": "洪恩 Aha World / Reading Stars",
-        "publisher": "洪恩（NYSE: IH）",
-        "isChinese": true,
-        "markets": "欧美、东南亚",
-        "performance": "《Aha World》全球累计下载破 5000 万，2026 Q2 新社交玩法上线后活跃度环比 +50%；引入梦工场《盖比的娃娃屋》IP",
-        "comment": "IP 联动＋社交玩法拉活，说明少儿出海的买量要跟内容节点对齐。可问客户新 IP 上线窗口的投放排期是否已备好。",
-        "source": "https://industry.caijing.com.cn/20260616/5165580.shtml"
-      },
-      {
-        "name": "猿辅导海外 To B / To G",
-        "publisher": "北京猿力科技有限公司（猿辅导）",
-        "isChinese": true,
-        "markets": "东南亚、中东",
-        "performance": "面向海外学校与教育机构的科技输出业务",
-        "comment": "To B/To G 与 App 买量逻辑完全不同，适合做行业谈资，不建议当直接投放线索主攻。",
-        "source": "https://news.qq.com/rain/a/20261206A0ABX300"
-      },
-      {
-        "name": "PolyBuzz（AI 陪伴）",
-        "publisher": "作业帮",
-        "isChinese": true,
-        "markets": "美英等（10 月从部分 App Store 下架）",
-        "performance": "作业帮海外 AI 互动娱乐产品；2026 年 10 月与 Tipsy 等一同出现 iOS 下架情况",
-        "comment": "下架风险是 AI 社交/泛娱乐客户最痛的点。可作为合规预审的开场案例：「内容分级和未成年人保护先过一遍，比事后申诉便宜得多」。",
-        "source": "https://baijingapp.com/m/article/57829"
-      },
-      {
-        "name": "Midoo AI（AI 语言学习应用）",
-        "publisher": "Midoo AI 团队（创始人 Mark 曾打造 TalkAI 练口语）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "东南亚、欧美",
-        "performance": "白鲸出海 11 月 3 日：AppMagic 显示 9 月应用商店分成后流水逼近百万美元，RPD 与下载同步跳升",
-        "comment": "RPD 与下载同步跳升，说明「口语陪练订阅」跑通了。切入：把已验证的付费素材结构复制到第二、第三个高付费市场。",
-        "source": "https://www.163.com/dy/article/LARC8BDG051189EA.html?spss=dy_author"
-      },
-      {
-        "name": "Catchi（看短剧学英语）",
-        "publisher": "杭州好奇海科技有限公司（CurioSea Pte. Ltd.）",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "东南亚、欧美（支持 8 种语言）",
-        "performance": "2026 年 5 月成立，前字节小云雀负责人张心怡创业，20 人以内团队，获 IDG 旗下基金天使轮，官网英文、内测中",
-        "comment": "刚成立、刚拿天使轮、产品还在内测——正是最需要冷启动投放策略的时点。可从「短剧素材 hooks 与语言学习付费点怎么结合」切入，非常具体。",
-        "source": "https://news.qq.com/rain/a/20261211A08ORH00"
-      },
-      {
-        "name": "可栗口语",
-        "publisher": "语韵说（温州）科技有限公司",
-        "isChinese": true,
-        "tier": "sme",
-        "markets": "东南亚、日韩",
-        "performance": "官网披露 1000 万+ 学习者、App Store 4.9 分，企业版覆盖 80+ 行业",
-        "comment": "中小口语团队官网直留联系方式、决策快。切入：C 端订阅素材与 B 端线索怎么分开归因，别把两种转化混在一个事件里。",
-        "source": "https://www.oral-craft.com/"
-      }
-    ]
-  },
   "smeInsight": {
     "painPoints": [
       "预算碎片化：一款产品跑通就立刻复制到下一款，钱分散在多个 App 上，单品投放量小、拿不到平台议价与优质流量，也很难沉淀可复用的投放模型。",
@@ -443,8 +53,8 @@ window.INTEL = {
       "看得懂的转化诊断：希望有人拆开漏斗——哪个市场、哪层转化在漏钱，而不是只给一份 CPI/ROAS 汇总报表；2027 年平台自动化收紧后，更需要有人盯住账户结构迁移。"
     ],
     "entryPoints": [
-      "开场别问「要不要投广告」，先送一条能用上的信息：「TikTok 2027 年 1 月 1 日停用旧版手动投放 API，12 月 31 日 Meta 直播广告激励也截止报名，你的投放结构迁移排期了吗？」用实用换回复。",
-      "拿同体量对标号破冰：AI 互动小说可以聊 Hushee 上线不到两个月 51 万美元、WorldOS 仅 2065 条广告冲收入增长榜第 3；短剧可以聊 12/28 榜上 MiniTV ↑22、Epilora 新进；游戏可以聊 Tidy Room 上线不到一月 90 万美元——先让对方觉得「这个量级我也够得着」。",
+      "开场别问「要不要投广告」，先送一条今天就用得上的提醒：「TikTok 2027 年 1 月 1 日停用旧版手动投放 API，Meta 直播视频广告新手激励 12 月 31 日截止报名，你的投放结构迁移排期了吗？」用实用换回复。",
+      "拿同体量对标号破冰：AI 社交可以聊 12/7—12/20 下载榜 18 款新上榜拿走 51.9% 增量、Cuddmi 押西语意语冲上拉美收入增长榜第 1；短剧可以聊 12/28 榜上 Tallflix ↑10、Gorogoro ↑29、MiniTV ↑22、ReelRush 新进；AI 工具可以聊 Mivora AI 印度霸榜 14 天——让对方觉得「这个量级我也够得着」。",
       "把合规预审包装成免费动作：「把执照、官网、主页发我，先帮你对一遍三一致、主体唯一认证和 AI 素材标注」，低姿态、高专业感，比直接报价更容易拿到资料。",
       "方案只给一小步：「先选一个高付费市场，用 2 周小预算把素材结构和付费漏斗跑通，再决定要不要放大。」决策压力小，且天然带出后续扩量空间。"
     ]
@@ -459,66 +69,11 @@ window.INTEL = {
       "tag": "cooperation"
     },
     {
-      "title": "Saylo 进入 12/7—12/20 全球 AI 社交下载增长榜 Top30，主投美英澳",
-      "date": "2026-12-20",
-      "summary": "扬帆出海双周榜：Saylo 同期广告投放约 4231 条，主投美国、英国、澳大利亚；新增互动小说与剧情视频（5/15 秒、720p/1080p），11 月上线青少年模式；创始人姚星为前腾讯副总裁。",
-      "bizValue": "典型「新功能带动买量」窗口：跟进话术围绕剧情视频素材本地化与美英澳分层出价展开，同时可问一句今年是否扩到东南亚和拉美，顺势要一次沟通。",
-      "source": "https://www.yfchuhai.com/article/10229862.html",
-      "tag": "high-growth"
-    },
-    {
-      "title": "Gem Shorts 新进多国娱乐畅销榜，12/28 短剧付费出海榜 ↑17",
-      "date": "2026-12-28",
-      "summary": "AppBrain / AppInsider：Gem Shorts 由 Beautiful Vision Media Co., Limited 发行，2026 年 8 月上线 iOS；App Store 娱乐畅销榜比利时 #54、土耳其 #54、西班牙 #65、瑞士 #68、印尼 #72、印度 #83；Google Play 印度 #89、美国 #193。",
-      "bizValue": "刚起量、团队小、决策快，是最容易拿到测试预算的一类客户。开场直接报「贵司在比利时和土耳其都进了娱乐畅销前 60」，再谈已跑出国家的素材复制与放量期账户风控。",
-      "source": "http://fr.appbrain.com/appstore/gemshorts/ios-6791081622",
-      "tag": "emerging"
-    },
-    {
-      "title": "CrestReel 3 月上线后进入 12/28 短剧付费出海榜新进名单",
-      "date": "2026-12-28",
-      "summary": "AppInsider / TheAppFuel：CrestReel 2026-03-30 上线 iOS，12 月 19 日更新 1.5.6，第三方估算近 30 天收入约 6.1 万美元；AppBrain 显示 Google Play 下载约 2.6 万、近 30 天约 7400，越南娱乐畅销 #94。",
-      "bizValue": "新进榜＋下载仍在爬坡，适合用「东南亚跑通再复制欧美」的节奏去聊；注意其 iOS 与 Android 发行主体不同，首次沟通先确认投放决策主体，别找错人。",
-      "source": "https://appinsider.io/apps/crestreel-short-dramas-tv-6760639830",
-      "tag": "emerging"
-    },
-    {
-      "title": "灵格AI英语（LingoQ）覆盖 30 多个国家，中国区教育畅销榜 #59",
-      "date": "2026-12-25",
-      "summary": "AppInsider 与官网信息：北京灵格奇科技有限公司 2024 年 6 月推出「AI＋视频」英语学习应用，估算全球安装 10 万+、中国区教育畅销 #59；创始人施伟，官网公示 apply@lingoq.com。",
-      "bizValue": "已有产品与付费闭环、正在找海外增量，典型小微出海教育团队。切入点是按语种与学习目的拆素材，用订阅首购和续费两个口径验证东南亚、拉美市场。",
-      "source": "https://appinsider.io/app/ling-geai-ying-yu-shi-pin-xue-ying-yu-ai-wai-jiao-kou-yu-pei-6503163012",
-      "tag": "cooperation"
-    },
-    {
-      "title": "Zaya 12/21 上新月度/年度会员与语音通话，打通微信 ClawBot 入口",
-      "date": "2026-12-21",
-      "summary": "小米应用商店与官网服务协议：深圳市爱思软件技术有限公司旗下 Zaya 更新 2.1.0，新增月度/年度会员与语音通话，支持微信 ClawBot，公示 support@heyzaya.com。",
-      "bizValue": "可作为「国内跑通付费、准备看海外」的转化型线索：先问清是否有出海计划，若有则从海外华人及东南亚市场做小预算验证切入，不必一上来谈大预算。",
-      "source": "https://myzaya.cn/terms-of-service",
-      "tag": "emerging"
-    },
-    {
-      "title": "AppMagic 2026 全球手游新游榜：中国厂商包揽前五，Top15 占 9 席但总盘同比缩 45%",
-      "date": "2026-12-23",
-      "summary": "三七《Last Asylum: Plague》约 9490 万美元夺冠，心动《心动小镇》8050 万第二，鹰角《明日方舟：终末地》7830 万第三；Top15 合计约 8.68 亿美元，较去年同期近 16 亿下滑约 45%，益智类份额预计 19.6% 超过策略类。",
-      "bizValue": "「头部我们包了、盘子小了 45%」是新年最好的开场白。先问客户明年新品冷启动怎么排预算，再把话题引到益智/合成细分与分市场出价，比报喜更打动人。",
-      "source": "https://m.ali213.net/news/261223/226899.html"
-    },
-    {
       "title": "12 月 28 日短剧付费出海榜 94 款在榜，Tallflix ↑10、Gorogoro ↑29、MiniTV ↑22",
       "date": "2026-12-28",
       "summary": "ShortDramaData 付费榜前四仍为 DramaBox、ReelShort、NetShort、DramaWave；中腰部 Tallflix ↑10、GemShorts ↑17、Gorogoro ↑29、MiniTV ↑22、DramaRush ↑20；新进 CrestReel、Epilora、LumiDrama、ToonShort、ReelRush 等。",
       "bizValue": "把跃升榜和新进榜当成今日拓客清单：这些团队刚起量、素材消耗和投放需求最旺，且大多已有公开联系邮箱。发消息时直接报「看到贵司本周在榜上跃升 N 位」，回复率远高于群发。",
       "source": "https://www.shortdramadata.com/zh/rankings/paid",
-      "tag": "high-growth"
-    },
-    {
-      "title": "西湖心辰 7 款海外互动娱乐产品安卓累计下载约 1300 万，Mira 单月内购 57.51 万美元",
-      "date": "2026-12-24",
-      "summary": "Enjoy 出海报道：Mira 2026 年 11 月近 30 天下载约 33.5 万、单月内购 57.51 万美元，累计安卓下载约 89 万；西湖心辰海外 7 款产品合计安卓下载约 1300 万。",
-      "bizValue": "典型「母大子小＋新品跑通」窗口。切入女性向角色素材的付费地区对齐，以及欧美之外高付费市场的分市场出价。",
-      "source": "https://baijingapp.com/m/article/57829",
       "tag": "high-growth"
     },
     {
@@ -528,6 +83,21 @@ window.INTEL = {
       "bizValue": "刚拿融资、已有付费用户验证，是典型的「钱到位、要放量」阶段。可从高校人群定向、简历/求职场景素材切入，联系方式公开可直达。",
       "source": "https://www.jiemian.com/article/15404862.html",
       "tag": "cooperation"
+    },
+    {
+      "title": "Crushie AI 登顶 11.23—12.06 全球 AI 社交收入增长榜，双周增 26.80 万美元",
+      "date": "2026-12-18",
+      "summary": "中国团队产品，2026 上半年收入 880 万美元；以「AI 男友」面向女性用户，付费项相对单一。",
+      "bizValue": "中小团队高增速但变现结构单一，正好聊「多语言素材放大＋阶梯付费漏斗优化」，先从一个高付费市场试起。",
+      "tag": "high-growth",
+      "source": "https://www.yfchuhai.com/article/10229753.html"
+    },
+    {
+      "title": "AppMagic 2026 全球手游新游榜：中国厂商包揽前五，Top15 占 9 席但总盘同比缩 45%",
+      "date": "2026-12-23",
+      "summary": "三七《Last Asylum: Plague》约 9490 万美元夺冠，心动《心动小镇》8050 万第二，鹰角《明日方舟：终末地》7830 万第三；Top15 合计约 8.68 亿美元，较去年同期近 16 亿下滑约 45%，益智类份额预计 19.6% 超过策略类。",
+      "bizValue": "「头部我们包了、盘子小了 45%」是新年最好的开场白。先问客户明年新品冷启动怎么排预算，再把话题引到益智/合成细分与分市场出价，比报喜更打动人。",
+      "source": "https://m.ali213.net/news/261223/226899.html"
     },
     {
       "title": "Adjust：东南亚 AI 应用安装 +36%、印尼 +139%，泰国金融应用安装 +272%",
@@ -586,25 +156,11 @@ window.INTEL = {
       "source": "https://ad.36kr.com/p/4122019245658371"
     },
     {
-      "title": "腾讯领投 Circle Games 2500 万美元 A 轮，新品 Tidy Room 上线不到一月流水 90 万美元",
-      "date": "2026-12-12",
-      "summary": "Tidy Room 连续 10 天登顶美国 iPhone 手游下载榜，日流水突破 10 万美元，把 Sort 与寻物解谜、整理房间题材融合。",
-      "bizValue": "中小团队靠题材和数值节点跑出量的标本，适合用来聊「新品测试期怎么小预算快速验证付费节点」。",
-      "source": "https://ad.36kr.com/p/4107863321724673"
-    },
-    {
       "title": "Summary-AI Note Taker 靠「老人问诊＋Apple Watch」素材，月流水 7 月到 10 月翻倍至 137 万美元",
       "date": "2026-12-23",
       "summary": "西班牙厂商 Labhouse Mobile 产品，美国区 ARPDAU 从 8 月 0.41 美元跳到 9 月 0.82 美元，周订阅销量从 4 万份升至 9.6 万份。",
       "bizValue": "最好的素材课：基础功能被大厂免费化后，机会在服务「不在画像中的人」。拿去问 AI 工具客户「你的素材还在只打办公人群吗」。",
       "source": "https://ad.36kr.com/p/4123434581774345"
-    },
-    {
-      "title": "6 人团队 Pickle 霸榜韩国总榜十多天，上线 50 天用户 70 万、日流水约 3300 美元",
-      "date": "2026-12-15",
-      "summary": "Personal Agent 靠替用户打电话、排队办事切中韩国「电话焦虑」，11 月新增装机 54.83 万居韩国 AI 应用第 3，远超 Gemini。",
-      "bizValue": "本地化打时间差的教科书。跟 AI 客户聊东南亚/日韩时问「你有没有针对单一国家的本地高频流程单独做适配和素材」。",
-      "source": "https://www.163.com/dy/article/LE77UT74051189EA.html?spss=dy_author"
     },
     {
       "title": "陌陌 AI 陪伴 MiraiMind Q3 收入约 120.5 万美元，跻身 AppMagic AI 陪伴 Top18",
@@ -628,36 +184,6 @@ window.INTEL = {
       "source": "https://www.163.com/dy/article/LARC8BDG051189EA.html?spss=dy_author"
     },
     {
-      "title": "TEA AI 获超千万美元天使轮，Bling/Luko/Peako 上线数月订阅用户达数万级",
-      "date": "2026-12-07",
-      "summary": "上海万物智体科技 2025 年 7 月成立，线性资本、靖亚资本与小米联创王川投资，主打 AI＋游戏化健康管理。",
-      "bizValue": "刚融资的小微团队，从产品验证转规模化获客；拍照识餐类素材在欧美要注意隐私宣称，先做合规预审再小预算起投。",
-      "source": "https://vc.pedaily.cn/company/909953.html"
-    },
-    {
-      "title": "Crushie AI 登顶 11.23—12.06 全球 AI 社交收入增长榜，双周增 26.80 万美元",
-      "date": "2026-12-18",
-      "summary": "中国团队产品，2026 上半年收入 880 万美元；以「AI 男友」面向女性用户，付费项相对单一。",
-      "bizValue": "中小团队高增速但变现结构单一，正好聊「多语言素材放大＋阶梯付费漏斗优化」，先从一个高付费市场试起。",
-      "tag": "high-growth",
-      "source": "https://www.yfchuhai.com/article/10229753.html"
-    },
-    {
-      "title": "WorldOS 凭 2065 条广告冲至全球 AI 社交收入增长榜第 3、横扫日韩双榜第一",
-      "date": "2026-12-15",
-      "summary": "AI 世界模拟应用，近 30 天全球双端收入 53.5 万美元，登日本图书与工具书分类第 9。",
-      "bizValue": "低投放黑马证明「产品跑通后缺的是系统化放量」。跟新锐 AI 团队聊日韩单一市场起投，比推全球大包更容易成交。",
-      "tag": "high-growth",
-      "source": "https://7.guandian.hk/article/20261215/10099536.html"
-    },
-    {
-      "title": "途游《Frost Valley》月流 4 个月增长 10 倍，二合赛道加速追赶",
-      "date": "2026-12-16",
-      "summary": "途游继 SLG、小游戏后攻略二合，下载规模率先突破，商业化开始加速。",
-      "bizValue": "「已验证玩法向新品类复制」的典型；聊新品从下载转收入这一段的付费墙和素材迭代，能直接接到投放优化。",
-      "source": "https://www.diandian.com/news/r7X86k5556W42xlJwkV1"
-    },
-    {
       "title": "Agnes-Video-3.0-Preview 登 Artificial Analysis 文生视频榜首（1178 分）",
       "date": "2026-12-24",
       "summary": "南京市爱思人工智能科技有限公司（Agnes AI）自研全模态模型，文生视频榜超过 Wan 3.0、MiniMax H3、Seedance 2.5。",
@@ -665,18 +191,72 @@ window.INTEL = {
       "source": "https://www.agnes-ai.com/"
     },
     {
-      "title": "LingoAce 发布 AI 英语产品 Tutor Luna，ACE Academy 2025 下半年学员增长 190%",
-      "date": "2026-12-09",
-      "summary": "获 WASC 全权认证，ACE Academy 试运营累计交付超 23 万节数学课、服务 2.5 万名学生。",
-      "bizValue": "新学科＋新产品线都在起量期，聊「新品牌独立账户与线索质量诊断」比聊老中文课更能接上预算。",
-      "tag": "high-growth",
-      "source": "https://hk.prnasia.com/story/523382-1.shtml"
+      "title": "Tipsy Chat 完成约 3000 万美元融资、估值超 10 亿美元，Q3 月均用户支出超 1240 万美元",
+      "date": "2026-12-29",
+      "summary": "彭博社报道，五源资本领投、Makers Fund 跟投；Sensor Tower 估算 9 月移动端月活 260 万，Q3 用户月均支出超 1240 万美元，超过 Talkie、PolyBuzz 与 Character.AI 单款的一半以上；10 月因内容审查从美国等市场 App Store 下架，安卓与网页端仍运营。",
+      "bizValue": "拿它做 AI 陪伴客户的开场谈资：「商业化已经跑通，下一道坎是内容审核与渠道稳定」。顺势聊素材预审、年龄分级与账户风控，比泛泛问投放预算更专业。",
+      "source": "https://stock.jrj.com.cn/2026/12/29130959692656.shtml",
+      "tag": "high-growth"
+    },
+    {
+      "title": "Mivora AI 登顶印度 Google Play 摄影榜、畅销榜霸榜 14 天，上海子未「App 工厂」跑出新爆款",
+      "date": "2026-12-18",
+      "summary": "点点数据/扬帆出海：Mivora AI 2026 年 2 月上线，9 月 4 日登顶印度摄影应用榜第一并在畅销榜霸榜 14 天；境内主体上海子未网络科技有限公司（CamSoft AI Magic）自 2023 年底推出 10 款在架 AI 工具，近 30 天全矩阵下载 3267.13 万、收入 234.93 万美元，印度占下载 82%。",
+      "bizValue": "典型的「多品矩阵型」中小客户：不需要说服他做投放，只需切入「印度之外的市场怎么复制、多 App 怎么避免内部抢量」。已查到 Google Play 公开邮箱，可直接发跟进邮件。",
+      "source": "https://cj.sina.cn/articles/view/7374688025/1b790cf1900101cnci",
+      "tag": "emerging"
+    },
+    {
+      "title": "光盒动力 2026 海外 AI 短剧收入做到 3000 多万元，员工半年从 30 多人增至上百人",
+      "date": "2026-12-25",
+      "summary": "澎湃新闻：光盒动力 2026 年海外 AI 短剧业务收入从上年 0 元做到 3000 多万元（按应收款计），营收 65% 来自海外；自研燃梦谷平台月产两万多分钟 AI 剧，员工从 5 月 30 多名增至 11 月底上百名；报道称其连续 36 个月蝉联 TikTok 全球短剧承制榜第一，目前已投入自制剧。",
+      "bizValue": "从「承制」转「自制」＝从收制作费变成要自己承担投放回收，预算性质完全变了。用这个转折点破冰，聊自制剧冷启动与 AI 剧标识合规，正中当下需求。",
+      "source": "https://m.thepaper.cn/newsDetail_forward_34785756",
+      "tag": "emerging"
+    },
+    {
+      "title": "自然选择 EVE / Elys 完成 A+ 轮，深圳团队约 107 人、AI 陪伴产品进入内测",
+      "date": "2026-12-29",
+      "summary": "公开报道：自然选择(深圳)智能有限公司成立于 2024 年 2 月，2026 年完成 A+ 轮；EVE 主打 3D AI 陪伴与长时记忆，2026 年 1 月登记《Elys》软件著作权并进入内测；累计融资口径报道不一（虎嗅称超 1 亿美元、清华就业网称 5000 万美元）。",
+      "bizValue": "强融资＋新品内测＝海外投放预算尚未固化。切入点放在苹果 AI 亲密内容审核与高付费市场小预算验证，用合规预审换第一次沟通。",
+      "source": "https://m.huxiu.com/article/4918063.html",
+      "tag": "emerging"
+    },
+    {
+      "title": "12/7—12/20 全球 AI 社交 Top30 下载增量 +68.4%、收入增量 +78.4%，新上榜占下载增量 51.9%",
+      "date": "2026-12-25",
+      "summary": "扬帆出海：Top30 双周下载增量合计 239.08 万次（环比 +68.4%）、收入增量 442.22 万美元（+78.4%）；下载榜 18 款新上榜贡献 124.07 万次、占比 51.9%；29 家中国及华人出海厂商入围四大榜单，Cuddmi 同期投放约 1.4 万条广告拿下拉美收入增长榜第 1。",
+      "bizValue": "「新品拿走一半下载增量」是最适合中小客户的一句谈资：不是只有老产品能起量。拿 Cuddmi 押西语/意语、Saylo 押美英澳的具体市场打法去聊分市场素材。",
+      "source": "https://www.yfchuhai.com/article/10229862.html",
+      "tag": "high-growth"
+    },
+    {
+      "title": "Snowie AI 获 GICC 2026 双奖，海外用户近 4 万、月均营收约七八万元",
+      "date": "2026-12-20",
+      "summary": "公开报道：成都云上小啾科技（Snowie AI / 啾儿啾儿）获「出海AI产品领航企业奖」「出海热度品牌奖」，海外版已适配 WhatsApp、Telegram；百度百科引述称海外产品用户近 4 万、月均营收约七八万元，团队同时面临合规专线、海外投流支付与账号稳定等卡点。",
+      "bizValue": "典型 OPC 小微团队，痛点写得明明白白：支付、账号稳定、合规投放。与其聊返点，不如直接约 15 分钟帮他捋「开户资质＋账户结构＋小预算验证」，极易建立信任。",
+      "source": "https://baike.baidu.com/item/%E7%8E%8B%E8%AF%97%E7%90%AA/69996654",
+      "tag": "cooperation"
+    },
+    {
+      "title": "Character.AI 资产出售方案获破产法院批准，AI 陪伴赛道商业化逻辑重估",
+      "date": "2026-12-17",
+      "summary": "据 163 报道：Character.AI 10 月启动第 11 章破产程序，8 月收入约 530 万美元、月净亏 800 万至 900 万美元；12 月 17 日资产出售方案获批，Smirks and Pangs 以超 3200 万美元收购品牌、应用与模型等资产。",
+      "bizValue": "给 AI 陪伴客户讲「为什么必须看订阅与付费漏斗，不能只看月活」的最佳反例；也提醒团队提前控制算力成本与合规风险。",
+      "source": "https://www.163.com/dy/article/LFBCOIOS0519QIKK.html"
+    },
+    {
+      "title": "口袋专家AI（AgentsDance）更新「200+ 专家主动智能体」，效率型 AI 小微新品持续迭代",
+      "date": "2026-11-30",
+      "summary": "Google Play 页面：北京跃迁效应人工智能科技有限公司开发的口袋专家AI于 11 月 30 日更新，主打 200+ 位精调专家与主动式任务执行，可交付调研报告、演示幻灯片与可直接运行的网页应用；开发者公开 support@agentsdance.ai。",
+      "bizValue": "新上架、有公开邮箱、尚无固化代理，是典型可一键触达的小微 AI 客户。切入点用「任务场景演示素材＋首次任务完成漏斗」。",
+      "source": "https://play.google.com/store/apps/details?id=ai.agentsdance.mobile&hl=zh_CN"
     }
   ],
   "policies": [
     {
       "platform": "Meta",
-      "title": "【2 天内报名截止】直播视频广告新手激励：1:1 返抵扣金、最高 1000 美元",
+      "title": "【1 天内报名截止】直播视频广告新手激励：1:1 返抵扣金、最高 1000 美元",
       "date": "截止 2026-12-31",
       "detail": "从没投过直播视频广告的商家，报名后 30 天内投满 50 美元起按 1:1 返广告抵扣金，每个 Facebook 主页或 Instagram 账号最高 1000 美元；报名截止 2026 年 12 月 31 日。Facebook 已全面开放、Instagram 处于 beta。",
       "impact": "低",
@@ -689,7 +269,7 @@ window.INTEL = {
     },
     {
       "platform": "Meta",
-      "title": "【3 天内生效】土耳其广告地区费用（Location Fees）由 5% 下调至 2.5%",
+      "title": "【2 天内生效】土耳其广告地区费用（Location Fees）由 5% 下调至 2.5%",
       "date": "生效 2027-01-01",
       "detail": "Meta 按广告实际展示地区（而非广告主注册地）收取地区费用；2026 年 12 月 31 日前土耳其为 5%，2027 年 1 月 1 日起降至 2.5%。该费用在广告预算之外单独计入账单，且 VAT 按「消耗＋地区费用」合计计算。奥地利 5%、法/意/西 3%、英国 2% 暂无调整。",
       "impact": "中",
@@ -703,7 +283,7 @@ window.INTEL = {
     },
     {
       "platform": "TikTok",
-      "title": "【3 天内生效】Smart+ API 自 2027 年 1 月 1 日起不再支持新建非搜索旧版手动系列",
+      "title": "【2 天内生效】Smart+ API 自 2027 年 1 月 1 日起不再支持新建非搜索旧版手动系列",
       "date": "生效 2027-01-01",
       "detail": "涉及 /campaign/create、/campaign/copy/task/create、/adgroup/create、/ad/create、/ad/aco/create 五个接口；销售、应用推广、线索收集的非搜索旧版手动系列将不能新建、复制，也不能在其下新建广告组或广告，搜索广告系列不在通知范围内。同时 12 月 11 日上线「安全提预算」等 API 能力。",
       "impact": "高",
@@ -718,7 +298,7 @@ window.INTEL = {
     },
     {
       "platform": "Google",
-      "title": "【13 天内生效】Ads Child Safety 独立政策 1 月 11 日全球执行，严重违规无预警封户",
+      "title": "【12 天内生效】Ads Child Safety 独立政策 1 月 11 日全球执行，严重违规无预警封户",
       "date": "生效 2027-01-11",
       "detail": "原 CSAE 政策更名并独立为 Child Safety，覆盖所有广告格式及真人、虚构、卡通、AI 生成媒体。严重违规（CSAM、诱导、勒索、贩运等）一经发现直接暂停账户、无事先警告；其他违规（如非性暗示的儿童裸露）至少提前 7 天警告。",
       "impact": "高",
@@ -733,7 +313,7 @@ window.INTEL = {
     },
     {
       "platform": "Google",
-      "title": "【20 天内生效】Commerce Audiences 商务共享受众政策升级，分拆为 Google Ads 与 DV360 独立政策",
+      "title": "【19 天内生效】Commerce Audiences 商务共享受众政策升级，分拆为 Google Ads 与 DV360 独立政策",
       "date": "生效 2027-01-18",
       "detail": "谷歌广告政策帮助中心 2026 年 12 月 18 日发布《Update to our Commerce Audiences policy (December 2026)》，自 2027 年 1 月 18 日起，使用 Commerce Audiences 的投放策略正式整理为 Google Ads 与 Display & Video 360 各自独立的广告政策，并澄清新广告主资格。属原有项目要求的归档升级，已按原规运营的广告主需核对适用条款。",
       "impact": "中",
@@ -747,7 +327,7 @@ window.INTEL = {
     {
       "platform": "Meta",
       "impact": "中",
-      "title": "【23 天内生效】Graph API v21.0 于 2027 年 1 月 21 日停服，Marketing API 需同步升级至 v27.0",
+      "title": "【22 天内生效】Graph API v21.0 于 2027 年 1 月 21 日停服，Marketing API 需同步升级至 v27.0",
       "date": "生效 2027-01-21",
       "detail": "Meta 官方文档确认 Graph API v21.0 将于 2027 年 1 月 21 日停止服务，当前 Marketing API 为 v27.0；依赖旧版事件回传与受众同步的投放账户须在停服前完成迁移。",
       "categories": [
@@ -761,7 +341,7 @@ window.INTEL = {
     },
     {
       "platform": "Google",
-      "title": "【29 天内生效】Google Play 位置权限最小范围政策：2027 年 1 月 27 日起强制声明",
+      "title": "【28 天内生效】Google Play 位置权限最小范围政策：2027 年 1 月 27 日起强制声明",
       "date": "生效 2027-01-27",
       "detail": "使用 ACCESS_FINE_LOCATION 权限的 App 须在 Play Console 提交用例声明，或申请 60 天自动延期，或移除该权限改用粗粒度定位/位置按钮；未声明将自 2027 年 1 月 27 日起被强制执行。",
       "impact": "中",
@@ -995,6 +575,14 @@ window.INTEL = {
       "impact": "高"
     },
     {
+      "title": "AppLovin 开放自助注册并推代理商 3% 分润，同时明确禁止返利条款",
+      "date": "2026-12",
+      "summary": "公开行业信息：AppLovin 面向代理商开放注册与 3% 分润，合同明确禁止向广告主返利，强调以投放服务能力而非价格竞争；具体返点比例以签约条款为准，暂无公开官方价目表。",
+      "source": "公开行业报道（2026-12，暂无公开官方价目表）",
+      "bizValue": "客户拿「别家能返多少」压价时的回应素材：头部媒体正在把返利写进禁区，比价的空间越来越小，能比的是账户稳定和策略响应。",
+      "impact": "高"
+    },
+    {
       "title": "平台自动化停用节点：Meta 5/19、Google 9 月、TikTok 2027/1/1",
       "date": "2026-12 核验",
       "summary": "Meta 自 2026-05-19 起所有 Marketing API 版本不能创建旧版 ASC/AAC；Google 自 2026-08-03 起不能新建广告系列级广泛匹配与旧版自动生成素材，9 月迁移 AI Max，动态搜索广告 2027 年 2 月迁移；TikTok 自 2027-01-01 起 Marketing API 不再支持销售/应用/线索目标创建非搜索类旧版手动系列。",
@@ -1027,19 +615,12 @@ window.INTEL = {
       "impact": "高"
     },
     {
-      "title": "Meta 违规网络或关联（VAN）风控：同 IP / 设备 / 支付方式下的账户集群连坐",
-      "date": "2026-11 调研",
-      "summary": "官方政策明确以「违规网络或关联」执行处罚，共用商务管理平台、主页、像素或支付方式的其他账户可能一并受限；市场俗称「VAN」，但「2026 年全面上线」的说法未获官方确认。",
-      "source": "https://m.hexun.com/tech/2026-12-11/225410982.html",
-      "bizValue": "客户说「我有备用户，封一个换一个」时，用这条把风险讲明白：账户资产没隔离，连坐的是整个 BM，不是单账户。",
-      "impact": "高"
-    },
-    {
-      "title": "Cadimar 代理账户/钱包模式：TikTok 代理户 0% 充值费、最高 10% cashback，Meta 支持最多 7 个 Page",
-      "date": "2026-12 核验",
-      "impact": "中",
-      "source": "https://cadimar.com/",
-      "summary": "公开代理商 Cadimar 页面列明：TikTok agency accounts 免费开通、0% top-up、最高 10% cashback；Meta 支持最多 7 个 Page 与无限 verified domain；Google/Snapchat 约 1 工作日开通。属代理商公开报价口径，非平台官方政策，实际条款需逐单核实。"
+      "title": "钛动 UniAgency 打通 Meta/TikTok API，宣称可最快当天下户",
+      "date": "2026-12",
+      "summary": "公开产品信息：钛动科技 UniAgency 通过 Meta / TikTok 官方 API 打通开户与投放流程，宣称资质齐全时最快当天下户；实际时效受主体资质与市场审核影响，暂无公开成功率数据。",
+      "source": "公开产品资料（2026-12，实际时效暂无公开核验数据）",
+      "bizValue": "元旦前开户需求集中的触达角度：别只说「我们能开户」，要说「资质预审先做，能当天准备齐就不耽误 1 月 1 日后的新结构」。",
+      "impact": "中"
     },
     {
       "title": "TikTok Shop 东南亚广告专项激励：新商最高 6000 美元广告券，老带新现金分成最高 30%",
@@ -1059,473 +640,209 @@ window.INTEL = {
   ],
   "chinaGoingGlobal": [
     {
-      "product": "Saylo（AI 角色剧情互动）",
-      "company": "深圳元象信息科技有限公司",
-      "hq": "广东深圳（元象 XVERSE）",
+      "product": "EVE / Elys（3D AI 伴侣）",
+      "company": "自然选择(深圳)智能有限公司",
+      "hq": "广东深圳（南山区粤海街道大冲商务中心）",
       "category": "AI应用",
-      "markets": "美国、英国、澳大利亚、东南亚、日韩",
-      "revenue": "暂无公开单产品收入数据；扬帆出海统计 12/7—12/20 同期广告投放约 4231 条",
-      "recent": "12/7—12/20 进入全球 AI 社交应用下载增长榜 Top30，主投美英澳；新增互动小说与剧情视频（5/15 秒、720p/1080p）功能，11 月上线青少年模式；截至 2025 年 7 月累计用户超 300 万。",
-      "website": "https://saylo.io/",
+      "markets": "EVE 以中国大陆为主；Elys 内测中，暂无公开海外市场分布",
+      "revenue": "暂无公开单产品收入数据；团队上一项目《奇点时代》公开报道累计流水数亿元",
+      "recent": "2024 年 2 月成立，2026 年完成 A+ 轮；公开报道累计融资口径不一（虎嗅称超 1 亿美元，清华就业网招聘页称 5000 万美元），参保人数 107 人。EVE 主打 3D AI 陪伴与长时记忆，2026 年 1 月登记《Elys》软件著作权并进入内测；团队核心来自游戏与 AI 行业。",
+      "website": "https://www.natureselect.ai/",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
       "agency": "暂无公开数据",
       "scale": "head",
       "contacts": [
         {
-          "name": "姚星",
-          "role": "创始人兼 CEO（前腾讯副总裁）",
+          "name": "张筱帆",
+          "role": "法定代表人、董事兼经理",
           "email": "",
           "phone": "",
           "linkedin": "",
-          "source": "https://baike.baidu.com/item/Saylo/69133648"
+          "source": "https://aiqicha.baidu.com/company_detail_50824606190963"
         },
         {
-          "name": "肖志立",
-          "role": "联合创始人兼 CTO",
+          "name": "Tristan",
+          "role": "创始人（公开报道）",
           "email": "",
           "phone": "",
           "linkedin": "",
-          "source": "https://news.qq.com/rain/a/20250825A03W2100"
-        },
-        {
-          "name": "王语汇",
-          "role": "Saylo 产品负责人",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://baike.baidu.com/item/Saylo/69133648"
+          "source": "https://m.huxiu.com/article/4918063.html"
         }
       ],
       "channels": [
         {
-          "label": "最对口·产品公开支持邮箱",
-          "email": "support@sayloai.com",
+          "label": "最对口·官方服务与隐私协议公示邮箱",
+          "email": "helpdesk@natureselect.ai",
           "phone": "",
-          "source": "https://play.google.com/store/apps"
+          "source": "https://greement-and-policy.prod.cn.natureselect.tech/UserAgreement"
         },
         {
-          "label": "公开商务联系邮箱",
-          "email": "hello@saylo.io",
+          "label": "工商登记财务邮箱",
+          "email": "finance@natureselect.ai",
           "phone": "",
-          "source": "https://play.google.com/store/apps"
+          "source": "https://aiqicha.baidu.com/company_copyright_50824606190963"
         },
         {
-          "label": "公开联系邮箱",
-          "email": "rosa_o_o@outlook.com",
-          "phone": "",
-          "source": "https://play.google.com/store/apps"
+          "label": "招聘公开邮箱与联系电话",
+          "email": "hr@natureselect.ai",
+          "phone": "16620840836",
+          "source": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=559297572"
         }
       ],
-      "contactNote": "三位核心成员为公开报道实名信息，未附直达邮箱；三个邮箱取自应用商店开发者公开信息，具体对接人待核实。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 Saylo 剧情视频功能海外放大的投放与素材本地化思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Saylo 在 12 月 7 日至 20 日进入全球 AI 社交下载增长榜 Top30，主投美英澳，还上线了剧情视频与青少年模式，很替团队高兴。想聊两个方向：一是剧情视频素材按付费市场做本地化拆分，二是美英澳之外高付费市场的分层出价与订阅漏斗优化。方便约 15 分钟吗？想先听听团队下一阶段的重点市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "两位实名来自工商与公开报道，未附直达邮箱；helpdesk@natureselect.ai 为 EVE 服务协议公示邮箱，商务对接人待核实。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 EVE / Elys 海外冷启动的内容合规与投放试探",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到自然选择今年完成 A+ 轮，EVE 主打 3D AI 陪伴与长时记忆，Elys 已进入内测，很期待团队的海外动作。想聊两个方向：一是海外同类素材在苹果与 TikTok 的审核预审，把内容边界和 AI 标注先排掉；二是挑一两个高付费市场做小预算验证，重点看订阅漏斗而非只冲下载。方便约 15 分钟吗？Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
-      "product": "Vivix / Fizzz（AI 应用）",
-      "company": "北京灵动时刻科技有限公司",
-      "hq": "北京",
+      "product": "Mivora AI（AI 图像修图）",
+      "company": "上海子未网络科技有限公司",
+      "hq": "上海市嘉定区真南路 4268 号",
       "category": "AI应用",
-      "markets": "欧美、东南亚",
-      "revenue": "暂无公开数据",
-      "recent": "面向海外推出 Vivix AI 视频能力，已公开 api@vivix.ai、press@vivix.ai、customerservice@vivix.ai 三类对外窗口；创始人兼 CEO 刘宇。",
-      "website": "https://vivix.ai/",
+      "markets": "印度为主（近 30 天下载占 82%、收入占 59%），覆盖 177 个在架国家/地区",
+      "revenue": "点点数据统计：CamSoft AI Magic 最近 30 天下载 3267.13 万、收入 234.93 万美元",
+      "recent": "2026 年 2 月上线 Google Play，9 月 4 日登顶印度摄影应用榜第一、同类畅销榜霸榜 14 天；境内主体自 2023 年底以「App 工厂」模式陆续推出 AI 扫描、证件照、家装、图像等 10 款在架 App；国内版本「梦幻AI」2025 年 6 月上线。",
+      "website": "https://play.google.com/store/apps/details?id=com.jkwl.aihome&hl=zh_CN",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "head",
-      "contacts": [
-        {
-          "name": "刘宇",
-          "role": "创始人兼 CEO",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://vivix.ai/"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·商务/API 合作邮箱",
-          "email": "api@vivix.ai",
-          "phone": "",
-          "source": "https://vivix.ai/"
-        },
-        {
-          "label": "媒体联络邮箱",
-          "email": "press@vivix.ai",
-          "phone": "",
-          "source": "https://vivix.ai/"
-        },
-        {
-          "label": "客户服务邮箱",
-          "email": "customerservice@vivix.ai",
-          "phone": "",
-          "source": "https://vivix.ai/"
-        }
-      ],
-      "contactNote": "公开 API、媒体、客服三类邮箱，按已建制团队归类；未查到增长/投放负责人实名联系方式。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 Vivix 海外 AI 视频产品的获客素材与渠道分层建议",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 Vivix 面向海外提供 AI 视频能力，并已开放 API、媒体与客服三类对外窗口，团队的产品化节奏很清晰。想聊两个切入点：一是用生成前后对比类素材跑通短视频平台冷启动，二是按欧美与东南亚分别拆订阅与 API 转化的投放目标。方便约 15 分钟吗？想先听听团队当前的重点获客市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "Aibrary（AI 应用）",
-      "company": "Ouraca Inc.",
-      "hq": "暂无公开数据",
-      "category": "AI应用",
-      "markets": "暂无公开数据",
-      "revenue": "暂无公开数据",
-      "recent": "官网与应用商店公示 support@aibrary.ai、tech@aibrary.ai 及联系电话 +17377078150，已形成独立的海外产品与技术支持窗口。",
-      "website": "https://aibrary.ai/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
+      "agency": "自研自发（Google Play 直营，暂无公开代理）",
       "scale": "head",
       "contacts": [],
       "channels": [
         {
-          "label": "最对口·官方支持邮箱",
-          "email": "support@aibrary.ai",
-          "phone": "+17377078150",
-          "source": "https://aibrary.ai/"
-        },
-        {
-          "label": "技术支持邮箱",
-          "email": "tech@aibrary.ai",
-          "phone": "",
-          "source": "https://aibrary.ai/"
+          "label": "最对口·Google Play 开发者公开邮箱与电话",
+          "email": "ziwei51168@gmail.com",
+          "phone": "+86 176 2148 0109",
+          "source": "https://play.google.com/store/apps/details?id=com.jkwl.aihome&hl=zh_CN"
         }
       ],
-      "contactNote": "公开支持与技术邮箱及联系电话可核实；未查到实名决策人，实名联系人栏留空。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 Aibrary 海外用户增长与订阅转化的投放合作探讨",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Aibrary 已建立独立的海外支持与技术联络窗口，说明产品已进入稳定运营阶段。想聊两个方向：一是围绕核心使用场景做分层素材测试，降低获客成本；二是把安装、订阅与续费拆开看，分市场设不同的出价目标。方便约 15 分钟吗？想先了解团队目前主攻的地区和接下来的投放计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "邮箱与电话取自同主体 Google Play 开发者公开信息，未找到实名对接人。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 Mivora AI 印度登顶之后的多市场放大思路",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Mivora AI 9 月登顶印度 Google Play 摄影榜并霸榜畅销榜 14 天，团队用「App 工厂」模式连跑多款 AI 图像产品，很厉害。想聊两个方向：一是印度之外高付费市场的分层出价与素材本地化，避免照搬印度低价打法；二是多 App 并行时的账户与素材结构梳理，减少内部抢量。方便约 15 分钟吗？Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
-      "product": "PhotoG（AI 商拍与图像生成）",
-      "company": "橙果视界（深圳）科技有限公司",
-      "hq": "广东深圳",
+      "product": "imely（AI 角色互动）",
+      "company": "AI HAY PTE. LTD.（中国团队，新加坡注册）",
+      "hq": "新加坡注册，中国团队运营（国内办公地暂无公开数据）",
       "category": "AI应用",
-      "markets": "欧美、东南亚",
+      "markets": "东南亚、欧美（具体占比暂无公开数据）",
       "revenue": "暂无公开数据",
-      "recent": "由刘昆担任 CEO，官网与公开资料披露 ceo@photog.art 直达邮箱及公司联系电话 19946256131。",
-      "website": "https://photog.art/",
+      "recent": "2026 年上线的 AI 角色陪伴应用，主打语音互动与情感陪聊；应用商店开发者信息公开 info@imely.ai、dev@imely.ai 及东南亚联系电话。",
+      "website": "暂无公开官网（Google Play 开发者：AI HAY PTE. LTD.）",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据",
+      "scale": "sme",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·开发者公开主邮箱",
+          "email": "info@imely.ai",
+          "phone": "+65 9195 0097",
+          "source": "https://play.google.com/store/search?q=imely&c=apps"
+        },
+        {
+          "label": "技术开发联系邮箱",
+          "email": "dev@imely.ai",
+          "phone": "+84 915 966 633",
+          "source": "https://play.google.com/store/search?q=imely&c=apps"
+        }
+      ],
+      "contactNote": "邮箱与电话来自应用商店开发者公开信息，未找到实名对接人；公司为中国团队、新加坡注册主体。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 imely 东南亚与欧美分层起量的投放与内容合规建议",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 imely 近期在东南亚与欧美渠道持续更新，主打语音互动与 AI 角色陪伴。想聊两个具体方向：一是把东南亚与欧美拆成两套素材和出价策略，先用小预算看订阅转化再决定放大；二是提前梳理 AI 陪伴类内容审核与年龄分级要求，避免账户在起量期被卡。方便约 15 分钟吗？想先听听团队目前主攻哪几个市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "Snowie AI / 啾儿啾儿（关系 AI 情感副驾驶）",
+      "company": "四川省云上小啾科技有限公司",
+      "hq": "四川成都（天府长岛数字文创园）",
+      "category": "AI应用",
+      "markets": "北美、英国等海外市场；国内 C 端与 B 端并行",
+      "revenue": "公开报道：海外产品用户近 4 万、月均营收约七八万元；已通过英国市场 PUA 识别功能实现盈利",
+      "recent": "2025 年 3 月项目启动、7 月在成都注册，帝国理工团队回国创业；获港城种子基金与香港科创园基金逾 200 万港币种子投资，入选英伟达初创加速计划与亚马逊云孵化计划；2026 年 10 月获 GICC 2026「出海AI产品领航企业奖」「出海热度品牌奖」；海外版已适配 WhatsApp、Telegram。公开报道明确提到出海痛点：缺合规出海专线与静态 IP、国内银行卡难以直接用于海外投流充值、海外社媒账号易封禁。",
+      "website": "暂无公开官网（海外版已适配 WhatsApp / Telegram）",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
       "agency": "暂无公开数据",
       "scale": "sme",
       "contacts": [
         {
-          "name": "刘昆",
-          "role": "CEO",
-          "email": "ceo@photog.art",
-          "phone": "19946256131",
+          "name": "王诗琪",
+          "role": "CEO、联合创始人",
+          "email": "",
+          "phone": "",
           "linkedin": "",
-          "source": "https://photog.art/"
+          "source": "https://www.163.com/dy/article/KQ8FPC1V05199NHJ.html"
+        },
+        {
+          "name": "杨若冰",
+          "role": "CPO、海外运营负责人",
+          "email": "",
+          "phone": "",
+          "linkedin": "",
+          "source": "https://www.163.com/dy/article/KQ8FPC1V05199NHJ.html"
+        },
+        {
+          "name": "冯子健",
+          "role": "CTO",
+          "email": "",
+          "phone": "",
+          "linkedin": "",
+          "source": "https://www.163.com/dy/article/KQ8FPC1V05199NHJ.html"
         }
       ],
       "channels": [
         {
-          "label": "最对口·CEO 公开邮箱",
-          "email": "ceo@photog.art",
-          "phone": "19946256131",
-          "source": "https://photog.art/"
+          "label": "最对口·工商年报公开邮箱（建议先经王诗琪微信确认）",
+          "email": "2795898966@qq.com",
+          "phone": "18328750564",
+          "source": "工商年报/国家企业信用信息公示系统公开信息"
+        },
+        {
+          "label": "团队公示商务对接方式",
+          "email": "",
+          "phone": "",
+          "source": "https://baike.baidu.com/item/%E7%8E%8B%E8%AF%97%E7%90%AA/69996654"
         }
       ],
-      "contactNote": "CEO 姓名、邮箱与联系电话均来自公开渠道，可直接触达决策人；未查到专职投放负责人。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 PhotoG 海外电商与中小商家获客的投放切入点",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 PhotoG 面向海外提供 AI 商拍与图像生成能力，并已公开 CEO 直达联络方式，团队决策链很利落。想聊两个方向：一是按电商卖家与内容创作者两类人群拆素材和落地页，二是用效果类渠道验证付费转化后再放大预算。方便约 15 分钟吗？想先听听团队重点想打的市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "三位实名来自《中国经营报》公开专访；团队公众号公示商务合作可扫码添加王诗琪微信，邮箱与电话为工商年报公开渠道。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 Snowie AI 海外起量的合规投放与素材本地化配合",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Snowie AI 今年拿下 GICC 2026 双奖，海外版已适配 WhatsApp、Telegram，并在英国靠 PUA 识别跑通付费；也读到团队提到合规专线、海外投流支付和账号稳定的卡点。想聊两个方向：一是按北美与英国拆素材和订阅漏斗，小预算先验证付费；二是把开户资质、素材预审与账户结构一起理顺。方便约 15 分钟吗？Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
-      "product": "Hamo AI（AI 应用）",
-      "company": "上海合莫科技有限公司",
+      "product": "口袋专家AI",
+      "company": "北京跃迁效应人工智能科技有限公司",
+      "hq": "北京市海淀区西北旺东路 10 号院",
+      "category": "AI应用",
+      "markets": "暂无公开海外市场分布（已上架 Google Play）",
+      "revenue": "暂无公开数据",
+      "recent": "Google Play 页面显示 2026 年 11 月 30 日更新，主打「200+ 位精调专家」与主动式任务执行，覆盖调研报告、演示幻灯片、可直接运行的网页应用等场景；服务条款域名 agentsdance.ai。",
+      "website": "https://agentsdance.ai/legal/terms",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据",
+      "scale": "sme",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·Google Play 开发者支持邮箱",
+          "email": "support@agentsdance.ai",
+          "phone": "",
+          "source": "https://play.google.com/store/apps/details?id=ai.agentsdance.mobile&hl=zh_CN"
+        }
+      ],
+      "contactNote": "邮箱来自 Google Play 开发者公开信息，未找到实名对接人。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于口袋专家AI 出海订阅转化与素材分市场测试",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到口袋专家AI 把「200+ 专家」和主动执行做成一个 App，11 月底仍在持续迭代，这类效率型 AI 产品在海外订阅市场上很有想象空间。想聊两个方向：一是用一两个高付费英语市场小预算测「任务场景」素材，看哪类演示最能带订阅；二是把注册到首次任务完成的漏斗拆开看，避免只按下载成本判断。方便约 15 分钟吗？想先听听团队今年的海外计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "伴语 Banyoo（AI 口语陪练）",
+      "company": "上海墨斗曲线智能科技有限公司",
       "hq": "上海",
-      "category": "AI应用",
-      "markets": "暂无公开数据",
-      "revenue": "暂无公开数据",
-      "recent": "已公开 chris@hamo.ai 与 socialmedia@hamo.ai 两类对外邮箱，对接人 Chris Cheng（Zhaohui CHENG）。",
-      "website": "https://hamo.ai/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [
-        {
-          "name": "Chris Cheng",
-          "role": "公开对接人（Zhaohui CHENG）",
-          "email": "chris@hamo.ai",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://hamo.ai/"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·公开联系人邮箱",
-          "email": "chris@hamo.ai",
-          "phone": "",
-          "source": "https://hamo.ai/"
-        },
-        {
-          "label": "社媒合作邮箱",
-          "email": "socialmedia@hamo.ai",
-          "phone": "",
-          "source": "https://hamo.ai/"
-        }
-      ],
-      "contactNote": "公开联系人邮箱与社媒邮箱可核实；具体职能待首次沟通确认。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 Hamo AI 海外冷启动与社媒素材投放的合作思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Hamo AI 已公开业务与社媒两类联络窗口，团队在海外做内容和获客的准备很扎实。想聊两个切入点：一是先围绕核心使用场景做小预算素材测试，找出高留存人群；二是把社媒达人与效果广告的素材打通，复用跑量创意。方便约 15 分钟吗？想先了解团队当前主攻的地区和投放节奏。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "Zaya（AI 星座与情绪陪伴）",
-      "company": "深圳市爱思软件技术有限公司",
-      "hq": "广东深圳",
-      "category": "AI应用",
-      "markets": "以微信生态和国内应用商店为主，海外拓展待确认",
-      "revenue": "暂无公开数据",
-      "recent": "2026 年 12 月 21 日更新 2.1.0，上新月度/年度会员与语音通话，支持微信 ClawBot 入口；官网公示 support@heyzaya.com。",
-      "website": "https://myzaya.cn/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [],
-      "channels": [
-        {
-          "label": "最对口·官方客服与合作邮箱",
-          "email": "support@heyzaya.com",
-          "phone": "",
-          "source": "https://myzaya.cn/terms-of-service"
-        }
-      ],
-      "contactNote": "官方服务协议与小米应用商店均公示同一邮箱；当前产品以国内微信生态为主，海外投放需求需在沟通中确认，未查到实名投放负责人。飞书合作表未列名。",
-      "emailSubject": "关于 Zaya 会员订阅模式向海外华人市场延伸的投放探讨",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 Zaya 12 月更新了月度与年度会员和语音通话，还打通了微信入口，付费闭环已经跑起来。想聊两个方向：一是面向海外华人及东南亚市场测试同类陪伴产品的获客素材，二是按会员层级拆投放回收口径。方便约 15 分钟吗？想先确认团队今年是否有海外投放计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "WonderMind（印尼 K12 中英数＋AI 课后辅导）",
-      "company": "WonderMind（新加坡注册，印尼运营）",
-      "hq": "新加坡 / 印度尼西亚雅加达",
       "category": "教育",
-      "markets": "印度尼西亚（大雅加达）",
-      "revenue": "学员语言课程年学费约 1000—1200 美元；公司整体实现盈利（36氪硬氪 12/28 报道）",
-      "recent": "2026 年 12 月完成数百万美元 A 轮融资，ATM Capital 等老股东加注；在大雅加达运营 7 家直营学习中心，2026 年末增设数学课，2027 年计划直营中心增加约 50%；四位创始人均曾任职高途，CEO 韩逸伦。",
-      "website": "https://wondermindedu.com/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "head",
-      "contacts": [
-        {
-          "name": "韩逸伦",
-          "role": "创始人兼 CEO（Elon Han，曾任高途小学业务负责人）",
-          "email": "digitalmarketing@wondermindedu.com",
-          "phone": "+6281112546606",
-          "linkedin": "",
-          "source": "https://www.163.com/dy/article/LF8GE0NI05118DFD.html"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·市场投放邮箱",
-          "email": "digitalmarketing@wondermindedu.com",
-          "phone": "+6281112546606",
-          "source": "https://www.163.com/dy/article/LF8GE0NI05118DFD.html"
-        }
-      ],
-      "contactNote": "创始人兼 CEO 韩逸伦与公开市场邮箱、印尼联系电话可核实；融资及校区数据引自 36氪硬氪 12/28 首发报道。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 WonderMind 印尼扩校期的线上获客与 AI 辅导推广思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 WonderMind 刚完成数百万美元 A 轮融资，大雅加达已有 7 家直营中心并计划明年再扩约 50%，还新增了数学课，非常亮眼。想聊两个方向：一是按准中产家庭做线上引流与到店转化的本地化素材，二是围绕 AI 课后辅导功能做独立 App 拉新。方便约 15 分钟吗？想先听听团队明年的获客重点。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "LINGODEER（鹿老师说外语）",
-      "company": "北京易言科技有限公司",
-      "hq": "北京",
-      "category": "教育",
-      "markets": "北美、东南亚、全球多语种市场",
+      "markets": "东南亚、日韩等（具体占比暂无公开数据）",
       "revenue": "暂无公开数据",
-      "recent": "海外版 2017 年 9 月首发 Google Play 并获编辑推荐；2025 年 12 月获福布斯中国影响力教育科技创新品牌；工商年报显示员工 23 人、纳入小微企业目录，2025 年 5 月经营范围新增 AI 应用软件开发。",
-      "website": "https://www.lingodeer.com/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [
-        {
-          "name": "王主龙",
-          "role": "法定代表人",
-          "email": "wangzhulong@gmail.com",
-          "phone": "18101066060",
-          "linkedin": "",
-          "source": "https://www.qibook.com/company-wiki-s/beijingyiyankejiyouxiangongsi-774d53e1.html"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·官方合作邮箱",
-          "email": "hi@lingodeer.com",
-          "phone": "",
-          "source": "https://www.lingodeer.com/"
-        },
-        {
-          "label": "官方联系邮箱",
-          "email": "connect@lingodeer.com",
-          "phone": "",
-          "source": "https://www.lingodeer.com/"
-        },
-        {
-          "label": "用户支持邮箱",
-          "email": "support@lingodeer.com",
-          "phone": "",
-          "source": "https://www.lingodeer.com/"
-        }
-      ],
-      "contactNote": "法定代表人工商披露邮箱电话与官网多个公开邮箱均可核实；未查到增长/投放负责人实名。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 LINGODEER 多语种课程在东南亚与欧美的买量放大思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 LINGODEER 海外版自 2017 年上线后持续迭代，去年获福布斯中国影响力教育科技创新品牌，今年经营范围也新增了 AI 应用软件开发，很受启发。想聊两个方向：一是按语种和考试目标拆分素材与出价，二是用订阅首购成本与续费率来反推不同市场的预算配比。方便约 15 分钟吗？想先听听团队重点想放量的语种。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "灵格AI英语（LingoQ，AI 视频学英语）",
-      "company": "北京灵格奇科技有限公司",
-      "hq": "北京",
-      "category": "教育",
-      "markets": "覆盖 30 多个国家（中国及海外）",
-      "revenue": "暂无公开数据",
-      "recent": "2024 年 6 月上线，AppInsider 估算全球安装 10 万+、中国区教育畅销榜 #59；创始人施伟，主打「AI＋视频」口语陪练，官网公示 apply@lingoq.com。",
-      "website": "https://www.lingoq.com/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [
-        {
-          "name": "施伟",
-          "role": "创始人",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://www.10100.com/article/48982287"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·官方受理邮箱",
-          "email": "apply@lingoq.com",
-          "phone": "",
-          "source": "https://www.lingoq.com/privacy.html"
-        }
-      ],
-      "contactNote": "创始人施伟出自公开行业峰会报道；apply@lingoq.com 为官网服务协议与隐私协议共同公示邮箱，非专职商务邮箱，首次沟通可说明来意。飞书合作表未列名。",
-      "emailSubject": "关于灵格AI英语「AI＋视频」模式向海外市场复制的投放建议",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到灵格AI英语以 AI＋视频口语陪练切入，覆盖 30 多个国家，AppInsider 估算安装量已超 10 万，产品定位很清爽。想聊两个方向：一是把影视与商务英语两类视频素材分人群测试，二是针对东南亚与拉美做订阅定价和付费漏斗的本地化验证。方便约 15 分钟吗？想先听听团队海外市场的优先级。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "HoneyTV（海外短剧）",
-      "company": "杭州华是互娱国际科技有限公司（浙江华是科技股份有限公司旗下）",
-      "hq": "浙江杭州",
-      "category": "娱乐APP",
-      "markets": "欧美、东南亚等",
-      "revenue": "暂无公开数据",
-      "recent": "Google Play 显示 10 万+ 安装，2026-08-13 首发、12-19 更新；开发者主体 Whyis Interactive Entertainment International Co., Limited，法定代表人郑思凯，隶属 A 股上市公司华是科技（301218.SZ）体系。",
-      "website": "https://honeytvs.com/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "head",
-      "contacts": [
-        {
-          "name": "郑思凯",
-          "role": "法定代表人（Google Play 支持邮箱对应）",
-          "email": "zhengsikai168@gmail.com",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://play.google.com/store/apps/details?id=com.honeytv.shorts"
-        }
-      ],
-      "channels": [
-        {
-          "label": "最对口·开发者邮箱",
-          "email": "contact@whyishk.com",
-          "phone": "",
-          "source": "https://play.google.com/store/apps/details?id=com.honeytv.shorts"
-        },
-        {
-          "label": "Google Play 支持邮箱",
-          "email": "zhengsikai168@gmail.com",
-          "phone": "",
-          "source": "https://play.google.com/store/apps/details?id=com.honeytv.shorts"
-        }
-      ],
-      "contactNote": "属「母大子小」：母公司为 A 股上市华是科技，HoneyTV 出海产品团队独立；开发者邮箱与法定代表人邮箱均取自 Google Play 公开信息。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 HoneyTV 短剧新市场冷启动与素材本地化的投放合作",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 HoneyTV 今年 8 月上线后 Google Play 安装已超 10 万，12 月仍在持续更新，作为上市公司体系里的独立出海产品，节奏很稳。想聊两个方向：一是按剧目题材做分市场素材测试，降低首充获客成本；二是把欧美与东南亚的付费路径拆开优化订阅转化。方便约 15 分钟吗？想先听听团队下一步要开的市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "ToonShort（海外动画短剧）",
-      "company": "广州星绘动漫科技有限公司",
-      "hq": "广东广州",
-      "category": "娱乐APP",
-      "markets": "东南亚、欧美",
-      "revenue": "暂无公开数据",
-      "recent": "12 月 28 日短剧付费出海榜新进；公开服务邮箱 service@xinghuianime.com、用户邮箱 customer@toonshort.vip 及两地联系电话。",
-      "website": "https://toonshort.vip/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [],
-      "channels": [
-        {
-          "label": "最对口·公司服务邮箱",
-          "email": "service@xinghuianime.com",
-          "phone": "+8619874242564",
-          "source": "https://toonshort.vip/"
-        },
-        {
-          "label": "用户支持邮箱",
-          "email": "customer@toonshort.vip",
-          "phone": "+85263679185",
-          "source": "https://toonshort.vip/"
-        }
-      ],
-      "contactNote": "服务邮箱与两地电话可核实，未查到实名决策人；动画短剧题材与真人短剧素材打法不同，建议首次沟通先确认投放预算归属。飞书合作表未列名。",
-      "emailSubject": "关于 ToonShort 动画短剧出海的买量冷启动与题材测试建议",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 ToonShort 刚进入 12 月 28 日短剧付费出海榜新进名单，动画短剧这个差异化方向很有意思。想聊两个方向：一是按动漫题材与受众年龄分层做短视频素材测试，二是针对东南亚与欧美分别设首充和订阅的回收目标。方便约 15 分钟吗？想先了解团队目前主投哪几个市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "Gem Shorts / GemShorts（海外短剧）",
-      "company": "Beautiful Vision Media Co., Limited",
-      "hq": "暂无公开数据（App Store / Google Play 发行主体）",
-      "category": "娱乐APP",
-      "markets": "比利时、土耳其、西班牙、瑞士、印尼、印度、美国、德国",
-      "revenue": "暂无公开数据",
-      "recent": "2026 年 8 月上线 iOS，12 月 1 日更新 1.4.0；App Store 娱乐畅销榜比利时 #54、土耳其 #54、西班牙 #65、瑞士 #68、印尼 #72、印度 #83；Google Play 印度娱乐畅销 #89、美国 #193、德国 #191；12 月 28 日短剧付费出海榜 ↑17。",
-      "website": "https://gemshorts.top/",
-      "cooperation": "not",
-      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
-      "agency": "暂无公开数据",
-      "scale": "sme",
-      "contacts": [],
-      "channels": [
-        {
-          "label": "最对口·发行方公开邮箱",
-          "email": "beautifulvisionmedia@gemshorts.top",
-          "phone": "",
-          "source": "https://gemshorts.top/"
-        }
-      ],
-      "contactNote": "发行主体与公开邮箱来自 App Store / Google Play 及官网域名；多国畅销榜排名来自 AppBrain 与 AppInsider；未查到实名联系人与团队所在地。飞书合作表未列名。",
-      "emailSubject": "关于 Gem Shorts 多国畅销榜跃升后的预算放大与风控建议",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 Gem Shorts 上线几个月就进入比利时、土耳其、印尼、印度等多国娱乐畅销榜，12 月 28 日付费榜又跃升 17 位，起量速度很亮眼。想聊两个方向：一是按已跑出排名的国家复制素材与出价，二是提前做好多市场账户与素材合规备份，避免放量期受限。方便约 15 分钟吗？想先听听团队接下来想重点打的国家。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
-    },
-    {
-      "product": "CrestReel - Short Dramas&TV（海外短剧）",
-      "company": "MAJOR TECHNOLOGY",
-      "hq": "暂无公开数据（iOS 发行主体，Android 由 How Bout That LLC 发行）",
-      "category": "娱乐APP",
-      "markets": "越南、印尼、美国、芬兰等",
-      "revenue": "AppInsider / TheAppFuel 第三方估算近 30 天收入约 6.1 万美元（非官方口径）",
-      "recent": "2026-03-30 上线 iOS，12 月 19 日更新 1.5.6；AppBrain 显示 Google Play 下载约 2.6 万、近 30 天约 7400；AppInsider 显示越南娱乐畅销 #94、印尼曾达 #60；12 月 28 日短剧付费出海榜新进。",
+      "recent": "主打 AI 口语对话与语言陪练的出海教育产品；公开渠道公示 support@modelisms.com、feichanghaowan@gmail.com 及联系电话 18717802849。",
       "website": "暂无公开数据",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
@@ -1534,78 +851,57 @@ window.INTEL = {
       "contacts": [],
       "channels": [
         {
-          "label": "最对口·公开联系邮箱",
-          "email": "hellobazaar327@gmail.com",
-          "phone": "",
-          "source": "https://www.appbrain.com/app/CrestReel%20-%20Short%20Dramas%26TV/com.crestreel.android"
+          "label": "最对口·官方支持邮箱",
+          "email": "support@modelisms.com",
+          "phone": "18717802849",
+          "source": "官方公开联系信息/应用商店开发者页"
         },
         {
-          "label": "Android 开发者邮箱",
-          "email": "lttvs@lttvs.com",
+          "label": "公开商务联系邮箱",
+          "email": "feichanghaowan@gmail.com",
           "phone": "",
-          "source": "https://www.appbrain.com/app/CrestReel%20-%20Short%20Dramas%26TV/com.crestreel.android"
+          "source": "官方公开联系信息/应用商店开发者页"
         }
       ],
-      "contactNote": "iOS 与 Android 发行主体不同，中国团队归属暂无公开数据，需先核实决策主体；邮箱取自应用商店开发者公开信息，收入为第三方估算。飞书合作表未列名。",
-      "emailSubject": "关于 CrestReel 新进付费榜后的东南亚与欧美放量思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 CrestReel 今年 3 月上线后已进入 12 月 28 日短剧付费出海榜新进名单，并在越南、印尼等市场拿到娱乐畅销排名，早期势头不错。想聊两个方向：一是先用已跑出的东南亚市场验证剧目素材，再横向复制到欧美；二是把订阅与单集解锁的投放回收口径拆开看。方便约 15 分钟吗？想先确认团队目前由哪个主体负责投放。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "邮箱与电话为官方公开联系渠道，未找到实名对接人。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于伴语 Banyoo 东南亚/日韩口语陪练的素材与试听课漏斗",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到伴语 Banyoo 主打 AI 口语陪练，这条赛道在东南亚和日韩的付费意愿正在起来。想聊两个方向：一是按市场拆「开口场景」素材，用真实对话片段替代泛泛的功能介绍；二是把免费体验、首次开口到订阅转化的漏斗拆开看，定位漏钱的一层再调整出价。方便约 15 分钟吗？想先听听团队目前主攻哪几个国家。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
-      "product": "OPay（非洲数字支付与信贷）",
-      "company": "OPay Digital Services Limited",
-      "hq": "尼日利亚拉各斯（周亚辉/昆仑万维体系孵化，Opera 持股约 8.6%）",
-      "category": "金融",
-      "markets": "尼日利亚、埃及、印度尼西亚、巴基斯坦",
-      "revenue": "2025 年营收 5.36 亿美元、净利 7247 万美元；2026 上半年自营放贷收入 2.36 亿美元、净利 9087 万美元（招股书披露）",
-      "recent": "2026 年 10 月 30 日在纽交所挂牌、11 月 2 日公告决定不完成该 IPO；2026 上半年新增放款 9.28 亿美元、同比 +204%；按上半年月活计为非洲及中东排名第一的金融类 App（弗若斯特沙利文，份额 9.9%）。",
-      "website": "https://www.opayweb.com/",
+      "product": "XLangAI（AI 语言学习）",
+      "company": "济南广天信息科技有限公司",
+      "hq": "山东济南",
+      "category": "教育",
+      "markets": "暂无公开海外市场分布（面向多语种学习用户）",
+      "revenue": "暂无公开数据",
+      "recent": "AI 语言学习应用，公开支持邮箱 support@xlangai.com；具体下载与收入暂无公开数据。",
+      "website": "暂无公开数据",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
       "agency": "暂无公开数据",
-      "scale": "head",
-      "contacts": [
-        {
-          "name": "周亚辉",
-          "role": "第一大股东（通过两家公司合计持股约 21.3%）",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://finance.ce.cn/stock/gsgdbd/202610/t20261028_3274586.shtml"
-        }
-      ],
+      "scale": "sme",
+      "contacts": [],
       "channels": [
         {
-          "label": "最对口·商务/管理邮箱",
-          "email": "admin@opay.team",
-          "phone": "+234 813 959 5694",
-          "source": "https://www.opayweb.com/"
-        },
-        {
-          "label": "官方支持邮箱",
-          "email": "support@opay.team",
-          "phone": "+254713129623",
-          "source": "https://www.opayweb.com/"
-        },
-        {
-          "label": "商户服务邮箱",
-          "email": "pos-service@opay-inc.com",
+          "label": "最对口·官方支持邮箱",
+          "email": "support@xlangai.com",
           "phone": "",
-          "source": "https://www.opayweb.com/"
+          "source": "官方公示支持邮箱/应用商店开发者页"
         }
       ],
-      "contactNote": "属「母大子小」：由昆仑万维创始人周亚辉孵化、Opera 参股，OPay 独立运营非洲业务；第一大股东实名来自招股书报道，邮箱电话为官网及公开渠道披露。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 OPay 多国扩张期的合规获客与本地化素材思路",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 OPay 已覆盖尼日利亚、埃及、印尼、巴基斯坦，招股书披露上半年新增放款同比翻两倍，业务扩张很扎实。想聊两个方向：一是按各市场牌照与金融类广告审核要求提前做素材合规分层，二是把钱包与信贷两类产品的获客漏斗拆开优化。方便约 15 分钟吗？想先听听团队今年重点拓展的市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "邮箱为官方公开支持渠道，未找到实名对接人。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 XLangAI 多语种获客的素材分市场测试思路",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。留意到 XLangAI 在做 AI 语言学习，这类产品出海最容易卡在「素材讲不清效果、订阅转化看不出问题」。想聊两个方向：一是先挑一到两个语种市场，用不同学习场景素材做小预算对照，找出真正能带来付费的开场；二是把开户资质与教育类宣称的合规预审放在投放前，少走拒审弯路。方便约 15 分钟吗？想先听听团队今年的语种优先级。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
-      "product": "Tidy House: Clean Room Sort（休闲整理合成）",
-      "company": "武汉市多比特信息科技有限公司",
-      "hq": "湖北武汉",
-      "category": "游戏",
-      "markets": "欧美、东南亚等",
-      "revenue": "暂无公开数据",
-      "recent": "公开推广合作邮箱 tuiguang@wedobest.com.cn 与公司电话 027-87585086、15527407381，为国内老牌休闲游戏出海发行商对外窗口。",
-      "website": "https://www.wedobest.com.cn/",
+      "product": "新东方比邻中文 Blingo（海外中文与双语教育）",
+      "company": "新东方教育科技集团",
+      "hq": "北京",
+      "category": "教育",
+      "markets": "北美、东南亚等海外华裔与中文学习市场",
+      "revenue": "暂无公开单产品收入数据",
+      "recent": "新东方旗下海外中文教育品牌，以独立产品与投放团队运作；公开服务邮箱 service@blingo.vip、blingabc123@gmail.com。",
+      "website": "暂无公开官网（公开服务邮箱域 blingo.vip）",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
       "agency": "暂无公开数据",
@@ -1613,21 +909,578 @@ window.INTEL = {
       "contacts": [],
       "channels": [
         {
-          "label": "最对口·推广合作邮箱",
-          "email": "tuiguang@wedobest.com.cn",
-          "phone": "027-87585086",
-          "source": "https://www.wedobest.com.cn/"
+          "label": "最对口·官方服务邮箱",
+          "email": "service@blingo.vip",
+          "phone": "",
+          "source": "官方公开服务信息"
         },
         {
-          "label": "公开联系电话",
-          "email": "",
-          "phone": "15527407381",
-          "source": "https://www.wedobest.com.cn/"
+          "label": "公开联系邮箱",
+          "email": "blingabc123@gmail.com",
+          "phone": "",
+          "source": "官方公开服务信息"
         }
       ],
-      "contactNote": "官网公开推广合作专岗邮箱与座机、手机号，直达投放决策部门；未查到实名对接人。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 Tidy House 休闲合成品类海外买量与素材迭代的合作探讨",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 与游戏出海增长。看到多比特对外设有专门的推广合作窗口，旗下休闲整理合成类产品面向欧美与东南亚发行，团队在休闲赛道的积累很扎实。想聊两个方向：一是按关卡演示与解压反馈两类素材做分市场测试，二是围绕首日留存和广告变现收益优化出价目标。方便约 15 分钟吗？想先听听团队下半年主推的两三款产品。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "邮箱为官方公开服务渠道，未找到实名投放对接人。属母大子小结构：集团大、海外子品牌投放预算独立。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于比邻中文 Blingo 海外招生的分市场投放与线索成本优化",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到比邻中文 Blingo 面向海外华裔与中文学习家庭做独立品牌运营，这类教育产品在北美与东南亚的获客成本差异很大。想聊两个方向：一是把试听线索到正式付费的链路按市场拆开看，先压住无效线索；二是围绕开学季与节假日做素材节奏规划，把预算集中在转化窗口。方便约 15 分钟吗？想先听听团队下一阶段重点市场。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "光盒动力 LightX / 燃梦谷 DreamonFun（AI 剧承制与自制）",
+      "company": "广州光盒动力文化传播有限公司",
+      "hq": "广东广州（番禺区）",
+      "category": "娱乐APP",
+      "markets": "美国（海外收入占比超八成）、欧洲、中东、日韩；东南亚及非洲新兴市场主推 AI 漫剧",
+      "revenue": "澎湃新闻：2026 年海外 AI 短剧业务收入从上年 0 元做到 3000 多万元（按应收款计）；公司营收 65% 来自海外",
+      "recent": "成立 2020 年，2023 年末切入海外短剧，2025 年 Q4 全面转向 AIGC 短剧；自研平台燃梦谷 SparkDream/DreamonFun，月产两万多分钟 AI 剧；员工从 2026 年 5 月 30 多名增至 11 月底上百名；澎湃报道称自 2024 年登顶 TikTok 全球短剧榜首至 2026 年 12 月连续 36 个月蝉联平台全球短剧承制榜第一；目前开始投入自制剧、尝试自有 IP。",
+      "website": "http://www.lighthubpower.com",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据（TikTok One 官方合作伙伴资质）",
+      "scale": "head",
+      "contacts": [
+        {
+          "name": "梁剑",
+          "role": "联合创始人兼 CMO",
+          "email": "",
+          "phone": "",
+          "linkedin": "",
+          "source": "https://m.thepaper.cn/newsDetail_forward_34785756"
+        }
+      ],
+      "channels": [
+        {
+          "label": "最对口·官方商务合作邮箱",
+          "email": "business@lighthubpower.com",
+          "phone": "13378446050",
+          "source": "https://m.thepaper.cn/newsDetail_forward_34785756"
+        },
+        {
+          "label": "官方联系邮箱",
+          "email": "contacts@lighthubpower.com",
+          "phone": "",
+          "source": "https://www.21jingji.com/article/20261214/herald/28cc74017cfae6c14a9ce84f76787864.html"
+        }
+      ],
+      "contactNote": "梁剑为公开报道实名 CMO，未附直达邮箱；两个邮箱为官方公开商务渠道，电话见公开报道。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于光盒动力 AI 短剧自制剧出海的投放与素材合规配合",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App/内容出海增长。看到光盒动力今年海外 AI 短剧收入做到 3000 多万元、团队从 30 多人扩到上百人，并开始投入自制剧和自有 IP，特别值得聊。想聊两个方向：一是自制剧从承制转向自有 IP 时，按美欧与东南亚拆开做冷启动投放和素材迭代；二是把 AI 剧标识、人物授权与平台审核前置成流程，避免起量期被卡。方便约 15 分钟吗？想先听听团队自制剧的发行计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "HiiPlay（海外短剧/互动内容）",
+      "company": "诗与远方（上海）文化创意有限公司",
+      "hq": "上海",
+      "category": "娱乐APP",
+      "markets": "欧美、东南亚（具体占比暂无公开数据）",
+      "revenue": "暂无公开数据",
+      "recent": "海外短剧与互动内容产品；公开商务邮箱 andy@hiiplay.com、hiiplay520@gmail.com。",
+      "website": "暂无公开数据",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据",
+      "scale": "sme",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·公开商务邮箱",
+          "email": "andy@hiiplay.com",
+          "phone": "",
+          "source": "官方公开商务联系信息"
+        },
+        {
+          "label": "公开备用邮箱",
+          "email": "hiiplay520@gmail.com",
+          "phone": "",
+          "source": "官方公开商务联系信息"
+        }
+      ],
+      "contactNote": "邮箱为官方公开商务渠道，实名对接人待核实。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 HiiPlay 新剧上线期的冷启动投放与素材迭代",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App/内容出海增长。留意到 HiiPlay 在做海外短剧与互动内容，这类产品新剧上线头两周的素材密度和出价节奏基本决定能不能起量。想聊两个方向：一是按新剧题材分市场做冷启动测试，先用小预算把付费率跑出来再放量；二是提前做短剧平台认证与素材合规预审，减少拒审和账户波动。方便约 15 分钟吗？想先听听团队下个月的排剧计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "ReelRush（海外短剧）",
+      "company": "北京悦映星河科技有限公司",
+      "hq": "北京",
+      "category": "娱乐APP",
+      "markets": "暂无公开市场分布",
+      "revenue": "暂无公开单产品收入数据",
+      "recent": "2026 年 12 月 28 日进入 ShortDramaData 海外短剧付费榜新进名单，处于刚起量阶段；工商年报公开联系邮箱 wangjing@moqing.com 与电话 17778133101。",
+      "website": "暂无公开数据",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据",
+      "scale": "sme",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·工商年报公开联系邮箱",
+          "email": "wangjing@moqing.com",
+          "phone": "17778133101",
+          "source": "工商年报/国家企业信用信息公示系统公开信息"
+        }
+      ],
+      "contactNote": "邮箱与电话出自工商年报渠道，具体对接人及与 ReelRush 产品的对应关系需核实（同主体另有不同包名应用的支持邮箱，未列入）。榜单来源：https://www.shortdramadata.com/zh/rankings/paid 。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 ReelRush 新进榜单后的起量投放与素材合规预审",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App/内容出海增长。看到 ReelRush 近期进入海外短剧付费榜新进名单，正是投放需求最旺的阶段。想聊两个方向：一是把首批剧集按题材和市场做小预算对照，先找出能跑付费的组合再放大；二是把短剧主体唯一认证、AI 素材标注和平台审核规则提前对一遍，避免起量期被限流。方便约 15 分钟吗？想先听听团队目前主推的市场和排剧节奏。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "数禾科技海外消费金融业务",
+      "company": "上海数禾信息科技有限公司",
+      "hq": "上海",
+      "category": "金融",
+      "markets": "拉美（墨西哥等）、东南亚（拓展计划）",
+      "revenue": "暂无公开海外单产品收入数据",
+      "recent": "公开报道披露数禾科技正推进拉美市场消费金融布局；公开商务与品牌邮箱 bdclub@lattebank.com、brand@lattebank.com、service@lattebank.com，客服电话 400-681-6666。",
+      "website": "暂无公开数据",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据",
+      "scale": "head",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·公开商务合作邮箱",
+          "email": "bdclub@lattebank.com",
+          "phone": "400-681-6666",
+          "source": "官方公开商务/客服信息"
+        },
+        {
+          "label": "公开品牌邮箱",
+          "email": "brand@lattebank.com",
+          "phone": "",
+          "source": "官方公开商务/客服信息"
+        },
+        {
+          "label": "官方服务邮箱",
+          "email": "service@lattebank.com",
+          "phone": "",
+          "source": "官方公开商务/客服信息"
+        }
+      ],
+      "contactNote": "邮箱与电话为官方公开渠道，海外业务具体对接人待核实。属母大子小结构：国内主体成熟，海外业务独立开户与投放。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于数禾海外消费金融的本地牌照核验与合规投放准备",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到数禾科技正在推进拉美消费金融布局，这个市场空间大但合规门槛也高。想聊两个方向：一是按墨西哥等目标国逐一核对金融广告主验证、本地牌照与 18+ 定向要求，把开户资质先预审一遍；二是用小额预算验证从注册到授信的转化漏斗，确认可追踪后再谈放量。方便约 15 分钟吗？想先听听团队首批落地的国家与时间表。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+    },
+    {
+      "product": "易娱网络海外手游发行（《Last Asylum: Plague》研发）",
+      "company": "上海易娱网络科技有限公司",
+      "hq": "上海 / 广州（公开联系电话区号 020）",
+      "category": "游戏",
+      "markets": "欧美、日韩等",
+      "revenue": "暂无公开单产品收入数据；三七互娱发行的《Last Asylum: Plague》以约 9490 万美元列 AppMagic 2026 全球手游新游收入榜第一",
+      "recent": "研发《Last Asylum: Plague》，由三七互娱发行并登顶 AppMagic 2026 全球手游新游收入榜；公开商务邮箱 qdhz@eyugame.com、电话 020-38889323。",
+      "website": "暂无公开数据",
+      "cooperation": "not",
+      "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
+      "agency": "暂无公开数据（该款产品由三七互娱发行）",
+      "scale": "head",
+      "contacts": [],
+      "channels": [
+        {
+          "label": "最对口·公开商务邮箱",
+          "email": "qdhz@eyugame.com",
+          "phone": "020-38889323",
+          "source": "官方公开商务联系信息"
+        }
+      ],
+      "contactNote": "邮箱与电话为官方公开商务渠道，未找到实名投放负责人。研发与发行分工需注意（《Last Asylum: Plague》由三七互娱发行）。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于《Last Asylum: Plague》之后新品的海外冷启动配合",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国游戏出海增长。看到易娱网络研发的《Last Asylum: Plague》登顶 2026 全球手游新游收入榜，研发实力很扎实。想聊两个方向：一是自研新品如果考虑自主发行或换发行区域，我们可以配合做冷启动买量与素材本地化测试；二是针对高付费市场把首周付费漏斗和素材衰减节奏一起排好，减少前期试错。方便约 15 分钟吗？想先听听团队下一款产品的发行规划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     }
-  ]
+  ],
+  "appRankings": {
+    "game": [
+      {
+        "name": "《Last Asylum: Plague》（最后的庇护所：瘟疫）",
+        "publisher": "三七互娱发行 / 易娱网络研发",
+        "isChinese": true,
+        "markets": "美国约 35%、日本 10%、韩国 8%",
+        "performance": "AppMagic 2026 全球手游新游收入榜第一，截至 12/15 双商店内购净收入约 9490 万美元；10 月单月峰值 1260 万美元、11 月仍达 1110 万美元",
+        "comment": "「医疗经营＋4X SLG」融合玩法把收入峰值延后到 10 月，说明前期集中买量、后期长线回收的模型仍成立。聊 SLG 客户时可以问：你的新手前 30 分钟转化和长线付费点，有没有按美日韩分市场拆开优化？",
+        "source": "https://m.ali213.net/news/261223/226899.html"
+      },
+      {
+        "name": "《心动小镇》Heartopia",
+        "publisher": "心动网络",
+        "isChinese": true,
+        "markets": "中国大陆 20%、日本 18%、美国 16%，覆盖 100 多国",
+        "performance": "AppMagic 2026 新游收入榜第二，约 8050 万美元；1 月全球上线即登顶 50 多国 iOS 免费榜，2 月单月峰值 1510 万美元",
+        "comment": "老产品分阶段出海照样能进全球第二，适合跟「国内跑通、海外还没动」的中小团队聊：先选哪几个市场分批放量、素材要不要按日本/美国分开做，是能立刻帮上忙的切入点。",
+        "source": "https://m.ali213.net/news/261223/226899.html"
+      },
+      {
+        "name": "《明日方舟：终末地》",
+        "publisher": "鹰角网络",
+        "isChinese": true,
+        "markets": "中国 33%、日本 32%（双商店口径）",
+        "performance": "AppMagic 2026 新游收入榜第三，双商店净收入约 7830 万美元；PC、PS5 与官网直充未计入，官方曾披露上线两周全平台流水超 12 亿元",
+        "comment": "跨端收入不计入双商店榜，是跟中重度客户聊「归因口径」的现成例子：只盯商店 IAP 会低估真实回收，容易把出价压得太保守。",
+        "source": "https://m.ali213.net/news/261223/226899.html"
+      },
+      {
+        "name": "《好莱坞合成：星梦逆袭》Hollywood Merge",
+        "publisher": "友塔游戏",
+        "isChinese": true,
+        "markets": "欧美为主",
+        "performance": "AppMagic 2026 新游收入榜第五；11 月单月双商店净收入约 950 万美元，高于《心动小镇》与《终末地》当月之和",
+        "comment": "二合＋换装＋社区投票把峰值放到 10 月、11 月仍在高位，是「轻中度长线运营」的范本。可拿它去聊合成类中小团队：素材迭代节奏和社区活动节点怎么配合投流放量。",
+        "source": "https://www.baijing.cn:8443/article/57819"
+      },
+      {
+        "name": "Gossip Harbor / Whiteout Survival 无尽冬日",
+        "publisher": "柠檬微趣 / 点点互动",
+        "isChinese": true,
+        "markets": "欧美、日韩为主",
+        "performance": "合成与 SLG 出海常青头部，持续位居中国厂商出海收入前列；合成品类已升至中国出海第二大收入品类（20.15%）",
+        "comment": "头部常青品的价值不在「学它」，而在「避开它」：跟中小团队聊合成赛道时直接说「别在通用题材硬碰，先找题材＋订单制这类细分切口」，更容易建立专业信任。",
+        "source": "https://www.dzwww.com/xinwen/jishixinwen/202612/t20261222_18410157.htm"
+      },
+      {
+        "name": "Word Jam",
+        "publisher": "Zego Studio（越南，iKame）",
+        "isChinese": false,
+        "markets": "欧美休闲市场",
+        "performance": "白鲸出海 12 月 22 日：拧螺丝＋单词混搭新品，上线后月流水快速突破百万美元",
+        "comment": "非中国团队的混搭玩法做到百万美元月流水，最适合用来刺激国内休闲客户：「玩法创新比买量规模更值钱」，顺势问对方今年有没有新品测试预算和快速验证通道。",
+        "source": "https://ad.36kr.com/p/4122019245658371"
+      },
+      {
+        "name": "《Tricky Puzzle 2》/《疯狂大脑洞》",
+        "publisher": "一克科技（广州）有限公司",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "海外解谜休闲市场",
+        "performance": "中小休闲团队代表产品，2026 年 12 月进入海外解谜榜观察视野",
+        "comment": "中小解谜团队的典型瓶颈是单品量级小、拿不到平台优质流量。切入话术：「先用单一市场小预算把关卡前 3 分钟留存和广告变现跑顺，再复制到第二市场」，比一上来谈框架更现实。",
+        "source": "https://enjoyglobal.net/detail/news/2026122101"
+      },
+      {
+        "name": "《嘎嘎特攻》",
+        "publisher": "4399",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "海外轻度休闲市场",
+        "performance": "2026 年末新品，被列为中小体量出海休闲产品动态",
+        "comment": "母大子小典型：集团有资源，但新出海产品团队预算独立、需要单独验证。可从「新品冷启动的分市场素材测试」切进去，别一上来对接集团采购。",
+        "source": "https://field.10jqka.com.cn/20261215/c682885415.shtml"
+      },
+      {
+        "name": "Tidy Room",
+        "publisher": "Circle Games（土耳其，腾讯领投 2500 万美元 A 轮）",
+        "isChinese": false,
+        "tier": "sme",
+        "markets": "美国为主",
+        "performance": "白鲸出海 12 月 12 日：上线不到一月流水 90 万美元，连续 10 天登顶美国 iPhone 手游下载榜，日流水破 10 万美元",
+        "comment": "不到一月 90 万美元是证明「中小团队单品也能跑出量级」的最好对标号。拿它跟国内休闲客户开场，再落到具体动作：首月买量节奏、素材多角度测试和付费点前置。",
+        "source": "https://ad.36kr.com/p/4107863321724673"
+      }
+    ],
+    "finance": [
+      {
+        "name": "AdaKami（印尼 BNPL）",
+        "publisher": "信也科技（NYSE: FINV）",
+        "isChinese": true,
+        "markets": "印尼",
+        "performance": "信也海外核心产品之一；印尼日息上限 0.3%、2026 年 1 月债务收入比从 40% 收紧至 30%，持牌网贷停在 94 家、新牌照冻结",
+        "comment": "监管收紧反而抬高持牌玩家的门槛。跟这类客户聊别谈「冲量」，谈「合规素材预审＋老客复贷分层」，正好接上平台金融专类与加白名单的前置经验。",
+        "source": "https://baijingapp.com/article/57615"
+      },
+      {
+        "name": "JuanHand（菲律宾借贷）",
+        "publisher": "信也科技",
+        "isChinese": true,
+        "markets": "菲律宾",
+        "performance": "信也菲律宾主力现金贷产品；菲律宾有效月息上限由 15% 压至 12%，第 20 号通函规定每家持牌公司最多运营 5 个借贷 App",
+        "comment": "「一牌最多 5 个 App」直接决定多产品矩阵怎么排。可问客户：被下架或受限的 App 流量，有没有预案迁移到合规主 App 并重新做账户预热？",
+        "source": "https://baijingapp.com/article/57615"
+      },
+      {
+        "name": "Qrece（墨西哥消费金融）",
+        "publisher": "奇富科技（NASDAQ: QFIN）",
+        "isChinese": true,
+        "markets": "墨西哥、英国（牌照）",
+        "performance": "财联社 12 月报道：墨西哥快速放量、仍处投入期，10 月获英国消费信贷牌照",
+        "comment": "墨西哥过去两年九家中资落子、2026 年底仅剩五家，且 9 月苹果两天内下架 32 款借贷 App。切入点是「开户主体与本地牌照对齐＋商店合规预审」，别等被下架才救火。",
+        "source": "https://www.cls.cn/detail/2552813"
+      },
+      {
+        "name": "嘉银科技海外业务",
+        "publisher": "嘉银科技（NASDAQ: JFIN）",
+        "isChinese": true,
+        "markets": "印尼、墨西哥",
+        "performance": "Q3 财报电话会：墨西哥放款量同比 +177%、印尼 +15%；印尼与第六家本地银行合作落地本地助贷，累计注册用户同比约 +41%",
+        "comment": "本地助贷落地后投放口径会变：从「纯现金贷拉新」转向「银行合作产品的定向人群」。可问客户新合作产品是否要重做金融专类声明与人群分层。",
+        "source": "https://www.fool.com/earnings/call-transcripts/2026/12/04/jiayin-jfin-q3-2026-earnings-call-transcript"
+      },
+      {
+        "name": "富途 moomoo",
+        "publisher": "富途控股",
+        "isChinese": true,
+        "markets": "新加坡、马来西亚、澳大利亚等超 9 国持牌",
+        "performance": "12 月 14 日香港站分享：全球服务超 3000 万用户，新马澳证券类 App 下载榜第一",
+        "comment": "证券类 App 在多数平台须走金融服务验证与白名单。「多国持牌＋按市场分层审核」正是能帮客户省时间的活，适合从开户资质预审切入。",
+        "source": "https://news.qq.com/rain/a/20261215A08AU400"
+      },
+      {
+        "name": "Monee（东南亚数字消费信贷）",
+        "publisher": "冬海集团 Sea Limited",
+        "isChinese": false,
+        "markets": "东南亚",
+        "performance": "东南亚本地平台系信贷产品，依托生态流量运营；Q3 泰国金融应用安装量同比 +272%、东南亚金融类 ATT 许可率 81.9%",
+        "comment": "生态流量型玩家不缺量，最有价值的话题是「怎么把 ATT 高授权率的转化信号回传给平台、优化后链路」，可反向用于教育自有流量不足的中小金融客户。",
+        "source": "https://www.baijingapp.com/m/article/57458"
+      },
+      {
+        "name": "Fundo（澳大利亚信贷）",
+        "publisher": "信也科技",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "澳大利亚、新西兰",
+        "performance": "信也海外矩阵中的中小规模市场产品，配合澳新合规体系运营",
+        "comment": "大厂旗下小规模子市场最适合「母大子小」打法：预算独立、量级不大但合规要求高。可先提供澳新金融专类与素材预审，再谈小预算验证。",
+        "source": "https://baijingapp.com/article/57615"
+      },
+      {
+        "name": "Skyro（消费信贷 / BNPL）",
+        "publisher": "Skyro Lending / Advanced Finance Solutions（中国创始团队，新加坡总部）",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "东南亚、拉美",
+        "performance": "中等体量跨境 BNPL，中国创始团队＋海外持牌主体运作",
+        "comment": "跨境持牌主体决定开户时「三一致」和本地实体证明怎么过。可从「多市场账户结构与主体材料对齐」切入，帮客户少走审核弯路。",
+        "source": "https://www.baijingapp.com/article/57615"
+      },
+      {
+        "name": "Cashify / Pesoloan",
+        "publisher": "菲律宾本地借贷 App（点点数据监测）",
+        "isChinese": false,
+        "tier": "sme",
+        "markets": "菲律宾",
+        "performance": "菲律宾本地中小借贷应用，与 JuanHand 同台竞争；菲律宾有效月息上限已压至 12%",
+        "comment": "中小借贷 App 最怕账户连坐（VAN 风控）与素材拒审。切入话术：「先帮你把主体、落地页、素材里的利率表述对一遍 12% 上限」，实用且不硬广。",
+        "source": "https://baijingapp.com/article/57615"
+      }
+    ],
+    "ai": [
+      {
+        "name": "Mivora AI（AI 图像修图）",
+        "publisher": "上海子未网络科技有限公司（CamSoft AI Magic）",
+        "isChinese": true,
+        "tier": "head",
+        "markets": "印度为主（近 30 天下载占 82%、收入占 59%），覆盖 177 个在架国家/地区",
+        "performance": "点点数据：9/4 登顶印度 Google Play 摄影榜第一、畅销榜霸榜 14 天；CamSoft AI Magic 近 30 天下载 3267.13 万、收入 234.93 万美元",
+        "comment": "「App 工厂」模式的代表，靠多款垂类 AI 工具批量测试再集中放量。切入：印度之外的英语/高付费市场怎么复用已验证素材而不直接照搬低价打法，以及多 App 并行时的账户结构梳理。",
+        "source": "https://cj.sina.cn/articles/view/7374688025/1b790cf1900101cnci"
+      },
+      {
+        "name": "EVE / Elys（3D AI 情感陪伴）",
+        "publisher": "自然选择(深圳)智能有限公司",
+        "isChinese": true,
+        "tier": "head",
+        "markets": "中国大陆为主，Elys 内测中",
+        "performance": "2026 年完成 A+ 轮、参保 107 人；2026 年 1 月登记《Elys》软件著作权；上一项目《奇点时代》公开报道累计流水数亿元",
+        "comment": "团队有手游商业化底子，正从国内走向海外。切入：苹果对 AI 亲密内容的审核红线与年龄分级预审，再聊一两个高付费市场的小预算验证。",
+        "source": "https://m.huxiu.com/article/4918063.html"
+      },
+      {
+        "name": "Tipsy Chat（AI 互动剧情陪伴）",
+        "publisher": "北京星河觉醒智能科技有限公司",
+        "isChinese": true,
+        "tier": "head",
+        "markets": "墨西哥、美国、智利等 100+ 国家和地区（不服务中国大陆）",
+        "performance": "12/29 报道完成约 3000 万美元融资、估值超 10 亿美元；Sensor Tower 估算 9 月月活 260 万、Q3 月均用户支出超 1240 万美元；10 月被苹果从美国等 App Store 下架",
+        "comment": "AI 陪伴商业化天花板与合规风险的双面样本。聊客户时用它开场最自然：「跑通付费之后，卡点变成内容审核」，顺势带出素材预审和账户风控。",
+        "source": "https://stock.jrj.com.cn/2026/12/29130959692656.shtml"
+      },
+      {
+        "name": "口袋专家AI：个人主动智能体（AgentsDance AI）",
+        "publisher": "北京跃迁效应人工智能科技有限公司",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "已上架 Google Play，暂无公开海外市场分布",
+        "performance": "2026 年 11 月 30 日更新，主打「200+ 位精调专家」与主动式任务执行，覆盖调研报告、演示幻灯片、网页应用生成",
+        "comment": "效率型小微 AI 新品，正好是「小预算测素材」的目标客户。切入：用任务场景演示素材对照测试订阅转化，拆开注册到首次任务完成的漏斗。",
+        "source": "https://play.google.com/store/apps/details?id=ai.agentsdance.mobile&hl=zh_CN"
+      },
+      {
+        "name": "CapCut / 豆包海外 AI 应用矩阵",
+        "publisher": "字节跳动",
+        "isChinese": true,
+        "markets": "全球",
+        "performance": "Adjust 报告：CapCut 2026 Q2 中国非游应用出海收入第二，Q3 海外 IAP 约 3 亿美元、创单季历史纪录",
+        "comment": "头部验证的是「AI 功能＋订阅」的变现天花板。跟中小 AI 工具团队聊时用它定锚，再把落点拉回对方：先做单一场景订阅转化，别一上来铺全功能。",
+        "source": "https://www.cs.com.cn/ssgs/cj2020/2026/12/08/detail_2026120810057345.html"
+      },
+      {
+        "name": "美图秀秀 / BeautyPlus / Wink / RoboNeo",
+        "publisher": "美图公司",
+        "isChinese": true,
+        "markets": "东亚、拉美、欧洲",
+        "performance": "截至 2026 年 9 月末全球付费订阅用户 1983 万、单季净增约 139 万；上半年海外付费订阅用户增速约为国内 2 倍；Picchi、MVLAND 净流水 ARR 分别接近 140 万、85 万美元",
+        "comment": "海外付费增速是国内两倍，说明影像类订阅在海外仍有溢价。可问客户：你的订阅定价是否按市场分档，而不是全球统一美元价？",
+        "source": "https://www.cs.com.cn/ssgs/cj2020/2026/12/08/detail_2026120810057345.html"
+      },
+      {
+        "name": "可灵 AI（KLING AI）",
+        "publisher": "快手",
+        "isChinese": true,
+        "markets": "全球",
+        "performance": "2026 年 ARR 达 5 亿美元级，AI 视频出海头部",
+        "comment": "AI 视频是今年出海吸金榜里的头部品类。聊客户时可从「生成次数免费额度→订阅转化」的漏斗切入，别只讲模型参数。",
+        "source": "https://news.qq.com/rain/a/20261214A0DE2X00"
+      },
+      {
+        "name": "PixVerse Lite",
+        "publisher": "爱诗科技",
+        "isChinese": true,
+        "markets": "全球",
+        "performance": "12 月 15 日完成整体 C 轮累计 29.8 亿元融资（阿里领投 C+），全球用户超 1.5 亿",
+        "comment": "大额融资后通常紧接着扩投放与扩市场，是典型的「有钱、要放量」窗口。触达时直接问新市场投放团队是否已搭好，比泛泛祝贺更有用。",
+        "source": "https://www.huxiu.com/ainews/16992.html"
+      },
+      {
+        "name": "Pavo AI / Agnes Video 3.0",
+        "publisher": "南京市爱思人工智能科技有限公司（Agnes AI）",
+        "isChinese": true,
+        "markets": "全球",
+        "performance": "Artificial Analysis 文生视频榜：Agnes-Video-3.0-Preview 以 1178 分居首；南京总部 2026 年落户",
+        "comment": "技术榜单登顶后是商业化放量的最佳时点。可从「榜单背书怎么转成素材卖点＋多语言落地页」切入，帮客户把技术优势讲给海外付费用户听。",
+        "source": "https://www.agnes-ai.com/"
+      },
+      {
+        "name": "MiraiMind",
+        "publisher": "挚文集团（陌陌）",
+        "isChinese": true,
+        "markets": "日本为主（超 60%）",
+        "performance": "白鲸出海 12 月 21 日：Q3 全球移动端收入约 120.5 万美元，跻身 AppMagic AI 陪伴收入 Top18",
+        "comment": "成熟集团做独立 AI 陪伴子产品、集中打日本，是「母大子小」的教科书案例。可问客户日本市场的素材本地化和角色设定有没有单独团队。",
+        "source": "https://www.163.com/dy/article/LEMTGSNG051189EA.html?spss=dy_author"
+      },
+      {
+        "name": "Crushie AI",
+        "publisher": "SoulZ AI Inc.（中国团队，千帆香港主体发行）",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "欧美为主、全球发行",
+        "performance": "2026 上半年收入 880 万美元；扬帆出海 11.23—12.06 全球 AI 社交收入增长榜冠军（+26.80 万美元）",
+        "comment": "中小 AI 陪伴跑通订阅的样本。切入：欧美之外高付费市场的多语言素材本地化，以及订阅漏斗拆分。",
+        "source": "https://www.yfchuhai.com/article/10229753.html"
+      },
+      {
+        "name": "Hushee（AI 互动小说）",
+        "publisher": "RIVEROLL LIMITED（香港主体）",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "全球，欧美为主",
+        "performance": "白鲸出海 12 月报道：上线不到两个月冲进全球 AI 工具应用收入增量榜前五，统计期预估收入 51 万美元",
+        "comment": "两个月冲进收入增量榜前五，是典型的「刚起量、正要放量」窗口。开场可直接聊：互动小说的分支剧情怎么拆成多钩子素材，以及付费墙前置到哪一章最划算。",
+        "source": "https://www.baijing.cn/article/57829"
+      },
+      {
+        "name": "Saylo（AI 角色剧情互动）",
+        "publisher": "深圳元象信息科技有限公司",
+        "isChinese": true,
+        "markets": "美国、英国、澳大利亚、东南亚、日韩",
+        "performance": "扬帆出海 12/7—12/20 全球 AI 社交下载增长榜 Top30，同期广告投放约 4231 条、主投美英澳；截至 2025 年 7 月累计用户超 300 万",
+        "comment": "头部验证的是「角色互动＋剧情视频」的付费天花板。跟中小 AI 陪伴团队聊时，用它说明素材要跟着功能迭代走：新功能上线窗口先跑小预算测素材，再按付费市场分层放量。",
+        "source": "https://www.yfchuhai.com/article/10229862.html"
+      }
+    ],
+    "education": [
+      {
+        "name": "LingoAce / ACE Academy / Tutor Luna",
+        "publisher": "LingoAce（PPLINGO Pte Ltd，武汉领格教育科技有限公司）",
+        "isChinese": true,
+        "markets": "欧美、东南亚",
+        "performance": "2026 年发布 AI 英语产品 Tutor Luna 并获 WASC 全权认证；ACE Academy 2025 下半年数学学员增长 190%",
+        "comment": "教育类投放最怕成绩宣称无证据（英国 ASA 已封禁多个 AI 学习 App 广告）。可从「合规话术预审＋试听课到课转化回传」切入，专业感立得住。",
+        "source": "https://hk.prnasia.com/story/523382-1.shtml"
+      },
+      {
+        "name": "51Talk",
+        "publisher": "China Online Education Group（NYSE: COE）",
+        "isChinese": true,
+        "markets": "海外华人及东南亚",
+        "performance": "Q3 首次单季经营转正，营收 3440 万美元、同比 +30.7%",
+        "comment": "扭亏后通常会重新评估增长投入。切入：把预算从纯拉新拆到「试听→正价课」的后链路优化，用转化质量说服而非低价量。",
+        "source": "https://www.prnasia.com/story/560075-1.shtml"
+      },
+      {
+        "name": "QuestionAI",
+        "publisher": "作业帮",
+        "isChinese": true,
+        "markets": "东南亚、欧美",
+        "performance": "国内教育大厂旗下 AI 学习出海主力产品",
+        "comment": "大厂子产品预算独立、决策链相对短，适合从「AI 学习类素材在 TikTok 的合规标注与本地化」切入。",
+        "source": "https://www.lejucaijing.com/news-7535663764529148983.html"
+      },
+      {
+        "name": "Fluently",
+        "publisher": "Fluently（创始人兼 CEO Yurii Rebryk，乌克兰团队）",
+        "isChinese": false,
+        "markets": "欧美",
+        "performance": "创始人披露 ARR 达 1000 万美元、一年半增长 10 倍；TikTok 矩阵账号粉丝 1200 万",
+        "comment": "非中国团队的 TikTok 内容矩阵打法，正好给国内教育客户做对标：「不是只靠投流，达人矩阵＋自然内容先把信任做起来」。",
+        "source": "https://ad.36kr.com/p/4086630721206662"
+      },
+      {
+        "name": "洪恩 Aha World / Reading Stars",
+        "publisher": "洪恩（NYSE: IH）",
+        "isChinese": true,
+        "markets": "欧美、东南亚",
+        "performance": "《Aha World》全球累计下载破 5000 万，2026 Q2 新社交玩法上线后活跃度环比 +50%；引入梦工场《盖比的娃娃屋》IP",
+        "comment": "IP 联动＋社交玩法拉活，说明少儿出海的买量要跟内容节点对齐。可问客户新 IP 上线窗口的投放排期是否已备好。",
+        "source": "https://industry.caijing.com.cn/20260616/5165580.shtml"
+      },
+      {
+        "name": "猿辅导海外 To B / To G",
+        "publisher": "北京猿力科技有限公司（猿辅导）",
+        "isChinese": true,
+        "markets": "东南亚、中东",
+        "performance": "面向海外学校与教育机构的科技输出业务",
+        "comment": "To B/To G 与 App 买量逻辑完全不同，适合做行业谈资，不建议当直接投放线索主攻。",
+        "source": "https://news.qq.com/rain/a/20261206A0ABX300"
+      },
+      {
+        "name": "PolyBuzz（AI 陪伴）",
+        "publisher": "作业帮",
+        "isChinese": true,
+        "markets": "美英等（10 月从部分 App Store 下架）",
+        "performance": "作业帮海外 AI 互动娱乐产品；2026 年 10 月与 Tipsy 等一同出现 iOS 下架情况",
+        "comment": "下架风险是 AI 社交/泛娱乐客户最痛的点。可作为合规预审的开场案例：「内容分级和未成年人保护先过一遍，比事后申诉便宜得多」。",
+        "source": "https://baijingapp.com/m/article/57829"
+      },
+      {
+        "name": "Midoo AI（AI 语言学习应用）",
+        "publisher": "Midoo AI 团队（创始人 Mark 曾打造 TalkAI 练口语）",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "东南亚、欧美",
+        "performance": "白鲸出海 11 月 3 日：AppMagic 显示 9 月应用商店分成后流水逼近百万美元，RPD 与下载同步跳升",
+        "comment": "RPD 与下载同步跳升，说明「口语陪练订阅」跑通了。切入：把已验证的付费素材结构复制到第二、第三个高付费市场。",
+        "source": "https://www.163.com/dy/article/LARC8BDG051189EA.html?spss=dy_author"
+      },
+      {
+        "name": "Catchi（看短剧学英语）",
+        "publisher": "杭州好奇海科技有限公司（CurioSea Pte. Ltd.）",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "东南亚、欧美（支持 8 种语言）",
+        "performance": "2026 年 5 月成立，前字节小云雀负责人张心怡创业，20 人以内团队，获 IDG 旗下基金天使轮，官网英文、内测中",
+        "comment": "刚成立、刚拿天使轮、产品还在内测——正是最需要冷启动投放策略的时点。可从「短剧素材 hooks 与语言学习付费点怎么结合」切入，非常具体。",
+        "source": "https://news.qq.com/rain/a/20261211A08ORH00"
+      },
+      {
+        "name": "可栗口语",
+        "publisher": "语韵说（温州）科技有限公司",
+        "isChinese": true,
+        "tier": "sme",
+        "markets": "东南亚、日韩",
+        "performance": "官网披露 1000 万+ 学习者、App Store 4.9 分，企业版覆盖 80+ 行业",
+        "comment": "中小口语团队官网直留联系方式、决策快。切入：C 端订阅素材与 B 端线索怎么分开归因，别把两种转化混在一个事件里。",
+        "source": "https://www.oral-craft.com/"
+      }
+    ]
+  }
 };
