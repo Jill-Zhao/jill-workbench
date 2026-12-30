@@ -640,59 +640,42 @@ window.INTEL = {
   ],
   "chinaGoingGlobal": [
     {
-      "product": "EVE / Elys（3D AI 伴侣）",
-      "company": "自然选择(深圳)智能有限公司",
-      "hq": "广东深圳（南山区粤海街道大冲商务中心）",
+      "product": "LiblibAI / 哩布哩布AI（AI 图像创作平台）",
+      "company": "北京演语科技有限公司",
+      "hq": "北京（海淀区）",
       "category": "AI应用",
-      "markets": "EVE 以中国大陆为主；Elys 内测中，暂无公开海外市场分布",
-      "revenue": "暂无公开单产品收入数据；团队上一项目《奇点时代》公开报道累计流水数亿元",
-      "recent": "2024 年 2 月成立，2026 年完成 A+ 轮；公开报道累计融资口径不一（虎嗅称超 1 亿美元，清华就业网招聘页称 5000 万美元），参保人数 107 人。EVE 主打 3D AI 陪伴与长时记忆，2026 年 1 月登记《Elys》软件著作权并进入内测；团队核心来自游戏与 AI 行业。",
-      "website": "https://www.natureselect.ai/",
+      "markets": "中国大陆为主，面向全球创作者开放（具体海外市场占比暂无公开数据）",
+      "revenue": "暂无公开收入数据；10 月公开访谈中投资人朱啸虎将其列为海淀有望达年化 10 亿美元收入的两家 AI 公司之一（属预测性表述，非实际收入）",
+      "recent": "2023 年 5 月成立，主打 AI 图像生成与模型创作社区；2026 年 11 月 26 日更新用户协议、12 月 3 日生效；官网公开商业合作邮箱 liblibai@163.com、客服邮箱 support@liblib.ai、招聘邮箱 join@liblib.ai。",
+      "website": "https://www.liblib.art/",
       "cooperation": "not",
       "coopModel": "飞书合作表 sY7Rf6!L 与 hlvScn!B 未列名，按潜在客户跟进",
       "agency": "暂无公开数据",
       "scale": "head",
-      "contacts": [
-        {
-          "name": "张筱帆",
-          "role": "法定代表人、董事兼经理",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://aiqicha.baidu.com/company_detail_50824606190963"
-        },
-        {
-          "name": "Tristan",
-          "role": "创始人（公开报道）",
-          "email": "",
-          "phone": "",
-          "linkedin": "",
-          "source": "https://m.huxiu.com/article/4918063.html"
-        }
-      ],
+      "contacts": [],
       "channels": [
         {
-          "label": "最对口·官方服务与隐私协议公示邮箱",
-          "email": "helpdesk@natureselect.ai",
+          "label": "最对口·官网商业合作邮箱",
+          "email": "liblibai@163.com",
           "phone": "",
-          "source": "https://greement-and-policy.prod.cn.natureselect.tech/UserAgreement"
+          "source": "http://www.liblib.ai/document/about"
         },
         {
-          "label": "工商登记财务邮箱",
-          "email": "finance@natureselect.ai",
+          "label": "官方客服邮箱",
+          "email": "support@liblib.ai",
           "phone": "",
-          "source": "https://aiqicha.baidu.com/company_copyright_50824606190963"
+          "source": "https://www.liblib.art/document/article_member"
         },
         {
-          "label": "招聘公开邮箱与联系电话",
-          "email": "hr@natureselect.ai",
-          "phone": "16620840836",
-          "source": "https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxx?zpxxid=559297572"
+          "label": "官方招聘邮箱",
+          "email": "join@liblib.ai",
+          "phone": "",
+          "source": "http://www.liblib.ai/document/about"
         }
       ],
-      "contactNote": "两位实名来自工商与公开报道，未附直达邮箱；helpdesk@natureselect.ai 为 EVE 服务协议公示邮箱，商务对接人待核实。飞书合作表未列名，按潜在客户跟进。",
-      "emailSubject": "关于 EVE / Elys 海外冷启动的内容合规与投放试探",
-      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到自然选择今年完成 A+ 轮，EVE 主打 3D AI 陪伴与长时记忆，Elys 已进入内测，很期待团队的海外动作。想聊两个方向：一是海外同类素材在苹果与 TikTok 的审核预审，把内容边界和 AI 标注先排掉；二是挑一两个高付费市场做小预算验证，重点看订阅漏斗而非只冲下载。方便约 15 分钟吗？Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
+      "contactNote": "邮箱来自官网「关于我们」与用户协议公示，未找到实名投放对接人。飞书合作表未列名，按潜在客户跟进。",
+      "emailSubject": "关于 LiblibAI 海外创作者增长的投放与素材本地化思路",
+      "emailBody": "您好，我是易点天下 Yeahmobi 的 Jill，专注中国 App 出海增长。看到 LiblibAI 2023 年成立以来把 AI 图像与模型创作社区做得很扎实，年底也在持续迭代会员服务。想聊两个方向：一是面向海外创作者按语种与付费市场拆素材，先用小预算验证哪类作品展示最能带注册；二是把免费试用到会员/积分付费的漏斗拆开看，定位真正漏钱的一层。方便约 15 分钟吗？想先听听团队今年的海外计划。Jill｜易点天下 Yeahmobi（A股上市，专注中国出海企业的海外增长服务）"
     },
     {
       "product": "Mivora AI（AI 图像修图）",
